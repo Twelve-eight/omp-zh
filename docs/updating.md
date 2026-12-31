@@ -101,6 +101,12 @@ node scripts/release.js <new>
 
 `release.js` 会再次运行验证，确认工作区干净，同步 `package.json`，生成 `SHA256SUMS.txt`，打 `v<new>-zh` 标签并创建 Release。先用 `--dry-run` 看一遍要执行的动作。
 
+### 本地上传较慢时
+
+如果使用 GitHub 托管构建，请在运行本地发布命令**之前**选这条路径。先将已验证的提交推到 GitHub，为它创建 `v<版本>-zh` 标签和同名 Release 草稿。进入 Actions 的 **Build verified release assets**，从 `main` 手动运行，填写上游版本号（如 `19.9.1`）和本地验收过的 exe 的完整小写 SHA-256。
+
+Windows 运行器从指定标签重建；产物必须和本地摘要一致。单独的上传任务只补齐草稿缺少的附件，对已有文件核对摘要，不覆盖、不发布。两份附件通过后再手动发布草稿并核对 Latest。
+
 ## 9. 更新本机安装（可选）
 
 ```powershell

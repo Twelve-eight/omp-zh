@@ -1,0 +1,96 @@
+name: Build verified release assets
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Upstream version (for example 19.9.1); the tag and draft must already exist'
+        required: true
+        type: string
+      sha256:
+        description: 'SHA-256 of the locally verified Windows executable'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+env:
+  VERSION: ${{ inputs.version }}
+  EXPECTED: ${{ inputs.sha256 }}
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - name: Validate release identifiers
+        shell: bash
+        run: |
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$EXPECTED" =~ ^[a-f0-9]{64}$ ]]
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: refs/tags/v${{ inputs.version }}-zh
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22
+      - name: Build from the tag and compare with the reviewed binary
+        shell: bash
+        run: |
+          set -euo pipefail
+          node scripts/fetch-upstream.js "$VERSION"
+          node build.js "$VERSION"
+          exe="omp-zh-${VERSION//./}.exe"
+          (cd work && printf '%s  %s\n' "$EXPECTED" "$exe" | sha256sum -c -)
+          node verify.js "$VERSION"
+          node scripts/check-overtranslation.js "$VERSION"
+          mkdir release
+          mv "work/$exe" release/
+          printf '%s  %s\n' "$EXPECTED" "$exe" > release/SHA256SUMS.txt
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: verified-windows-x64
+          path: release/
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
+  upload:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: verified-windows-x64
+          path: release
+      - name: Upload missing assets without overwriting or publishing
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        working-directory: release
+        run: |
+          set -euo pipefail
+          tag="v${VERSION}-zh"
+          exe="omp-zh-${VERSION//./}.exe"
+          printf '%s  %s\n' "$EXPECTED" "$exe" | sha256sum -c -
+          printf '%s  %s\n' "$EXPECTED" "$exe" | cmp - SHA256SUMS.txt
+          info=$(gh release view "$tag" --json databaseId,isDraft,tagName)
+          jq -e --arg tag "$tag" '.isDraft and .tagName == $tag' <<< "$info"
+          url="repos/$GH_REPO/releases/$(jq -r .databaseId <<< "$info")"
+          for file in SHA256SUMS.txt "$exe"; do
+            hash=$(sha256sum "$file" | cut -d ' ' -f 1)
+            state=$(gh api "$url")
+            jq -e '.draft' <<< "$state"
+            if ! jq -e --arg file "$file" 'any(.assets[]; .name == $file)' <<< "$state"; then
+              gh release upload "$tag" "$file"
+            fi
+            gh api "$url" | jq -e --arg file "$file" --arg digest "sha256:$hash" \
+              '.draft and any(.assets[]; .name == $file and .state == "uploaded" and .digest == $digest)'
+          done
