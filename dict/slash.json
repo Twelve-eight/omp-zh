@@ -521,27 +521,27 @@
   },
   {
     "from": "Inspect and operate memory maintenance",
-    "to": "检查并操作内存维护/Inspect and operate memory maintenance",
+    "to": "查看和管理代理记忆/Inspect and operate memory maintenance",
     "mode": "full"
   },
   {
     "from": "Show current memory injection payload",
-    "to": "显示当前内存注入负载/Show current memory injection payload",
+    "to": "查看本次注入上下文的记忆/Show current memory injection payload",
     "mode": "full"
   },
   {
     "from": "Show memory backend statistics",
-    "to": "显示内存后端统计/Show memory backend statistics",
+    "to": "显示记忆后端统计/Show memory backend statistics",
     "mode": "full"
   },
   {
     "from": "Run memory backend diagnostics",
-    "to": "运行内存后端诊断/Run memory backend diagnostics",
+    "to": "诊断记忆后端/Run memory backend diagnostics",
     "mode": "full"
   },
   {
     "from": "Clear persisted memory data and artifacts",
-    "to": "清空持久化内存数据和工件/Clear persisted memory data and artifacts",
+    "to": "清除已保存的记忆及相关文件/Clear persisted memory data and artifacts",
     "mode": "full"
   },
   {
@@ -551,7 +551,7 @@
   },
   {
     "from": "Enqueue memory consolidation maintenance",
-    "to": "将内存整合维护入队/Enqueue memory consolidation maintenance",
+    "to": "将记忆整合任务加入队列/Enqueue memory consolidation maintenance",
     "mode": "full"
   },
   {

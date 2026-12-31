@@ -87,7 +87,7 @@ omp
 
 ### 运行 `omp update` 之后界面变回了英文
 
-`omp update` 从官方服务器下载英文版并替换当前文件。重新从 Releases 下载 omp-zh 即可，配置和会话不受影响。以后更新请走 Releases，见 [第九章](./09-omp-zh.md)。
+旧版 `omp update` 会安装官方英文版。重新从 Releases 下载 omp-zh 即可，配置和会话不受影响。19.9.1 起汉化版会拒绝这种替换；请按[第九章](./09-omp-zh.md)更新。
 
 ### omp-zh 什么时候跟进上游新版本
 

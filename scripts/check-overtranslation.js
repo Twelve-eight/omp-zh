@@ -9,6 +9,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const { scan } = require('../lib/overtranslation.js');
 const { loadModules, moduleName } = require('../lib/bundle.js');
 
@@ -70,7 +71,24 @@ if (!fs.existsSync(exe)) {
 }
 
 const { mods } = loadModules(fs.readFileSync(exe));
-const modules = mods.map((m, index) => ({ index, name: moduleName(m), text: m.contents.toString('latin1') }));
+const patch = path.join(root, 'patches', `${version}.js`);
+const digest = fs.existsSync(patch) && require(patch).officialSha256;
+const official = opt('official') || path.join(root, 'work', `omp-dl-${tag}.exe`);
+let baseline;
+if (digest && fs.existsSync(official)) {
+  const buf = fs.readFileSync(official);
+  if (crypto.createHash('sha256').update(buf).digest('hex') !== digest) throw Error('Unknown reference binary');
+  baseline = loadModules(buf).mods;
+  if (mods.length !== baseline.length) throw Error('Reference module count mismatch');
+}
+const modules = [];
+for (const [index, m] of mods.entries()) {
+  // Upstream protocol values can themselves be Chinese. Only exempt byte-identical modules.
+  if (baseline && !m.name.equals(baseline[index].name)) throw Error(`Reference module ${index} mismatch`);
+  if (baseline && m.contents.equals(baseline[index].contents)) continue;
+  modules.push({ index, name: moduleName(m), text: m.contents.toString('utf8') });
+}
+if (baseline) console.log(`Compared ${mods.length} modules against verified upstream; ${modules.length} modified.`);
 const all = scan(modules);
 const violations = all.filter((v) => v.kind !== 'membership array');
 const advisory = all.filter((v) => v.kind === 'membership array');

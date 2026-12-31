@@ -1,0 +1,1997 @@
+[
+  {
+    "from": "price varies",
+    "to": "价格浮动/price varies",
+    "mode": "full"
+  },
+  {
+    "from": "pricing unknown",
+    "to": "价格未知/pricing unknown",
+    "mode": "full"
+  },
+  {
+    "from": "Cycle tool activity: detailed, concise, hidden",
+    "to": "切换工具活动显示方式：详细、简洁、隐藏/Cycle tool activity: detailed, concise, hidden",
+    "mode": "full"
+  },
+  {
+    "from": "Hide or show a pending ask dialog",
+    "to": "隐藏或显示待回答的提问对话框/Hide or show a pending ask dialog",
+    "mode": "full"
+  },
+  {
+    "from": "Approve a pending tool call",
+    "to": "批准待处理的工具调用/Approve a pending tool call",
+    "mode": "full"
+  },
+  {
+    "from": "Open a local:// file in external editor",
+    "to": "用外部编辑器打开 local:// 文件/Open a local:// file in external editor",
+    "mode": "full"
+  },
+  {
+    "from": "Retry last failed assistant turn, or abort and retry the request in flight",
+    "to": "重试助手上次失败的轮次，或中断并重试进行中的请求/Retry last failed assistant turn, or abort and retry the request in flight",
+    "mode": "full"
+  },
+  {
+    "from": "Fold or expand the latest aside or /btw note",
+    "to": "折叠或展开最近的旁聊或 /btw 笔记/Fold or expand the latest aside or /btw note",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the fullscreen transcript up a page",
+    "to": "在全屏会话记录中向上翻一页/Scroll the fullscreen transcript up a page",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the fullscreen transcript down a page",
+    "to": "在全屏会话记录中向下翻一页/Scroll the fullscreen transcript down a page",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the fullscreen transcript up half a page",
+    "to": "在全屏会话记录中向上翻半页/Scroll the fullscreen transcript up half a page",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the fullscreen transcript down half a page",
+    "to": "在全屏会话记录中向下翻半页/Scroll the fullscreen transcript down half a page",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll to the previous user prompt",
+    "to": "滚动到上一条用户提示词/Scroll to the previous user prompt",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll to the next user prompt",
+    "to": "滚动到下一条用户提示词/Scroll to the next user prompt",
+    "mode": "full"
+  },
+  {
+    "from": "Find text in the fullscreen transcript",
+    "to": "在全屏会话记录中查找文本/Find text in the fullscreen transcript",
+    "mode": "full"
+  },
+  {
+    "from": "Extend the fullscreen selection left",
+    "to": "将全屏选区向左扩展/Extend the fullscreen selection left",
+    "mode": "full"
+  },
+  {
+    "from": "Extend the fullscreen selection right",
+    "to": "将全屏选区向右扩展/Extend the fullscreen selection right",
+    "mode": "full"
+  },
+  {
+    "from": "Extend the fullscreen selection up",
+    "to": "将全屏选区向上扩展/Extend the fullscreen selection up",
+    "mode": "full"
+  },
+  {
+    "from": "Extend the fullscreen selection down",
+    "to": "将全屏选区向下扩展/Extend the fullscreen selection down",
+    "mode": "full"
+  },
+  {
+    "from": "Extend the fullscreen selection to line start",
+    "to": "将全屏选区扩展到行首/Extend the fullscreen selection to line start",
+    "mode": "full"
+  },
+  {
+    "from": "Extend the fullscreen selection to line end",
+    "to": "将全屏选区扩展到行尾/Extend the fullscreen selection to line end",
+    "mode": "full"
+  },
+  {
+    "from": "Clear the fullscreen selection",
+    "to": "清除全屏选区/Clear the fullscreen selection",
+    "mode": "full"
+  },
+  {
+    "from": "Copy selected fullscreen transcript text",
+    "to": "复制全屏会话记录中选中的文本/Copy selected fullscreen transcript text",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the fullscreen transcript up one line",
+    "to": "在全屏会话记录中向上滚动一行/Scroll the fullscreen transcript up one line",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the fullscreen transcript down one line",
+    "to": "在全屏会话记录中向下滚动一行/Scroll the fullscreen transcript down one line",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the fullscreen transcript to its start",
+    "to": "滚动到全屏会话记录开头/Scroll the fullscreen transcript to its start",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the fullscreen transcript to its end and follow new output",
+    "to": "滚动到全屏会话记录末尾并跟随新输出/Scroll the fullscreen transcript to its end and follow new output",
+    "mode": "full"
+  },
+  {
+    "from": "Show or fold the sessions rewinds, edits and retries forked from the selected one in the resume picker",
+    "to": "在恢复会话列表中展开或折叠从所选会话回退、编辑或重试产生的分支会话/Show or fold the sessions rewinds, edits and retries forked from the selected one in the resume picker",
+    "mode": "full"
+  },
+  {
+    "from": "Jump to the previous branch in /tree",
+    "to": "在 /tree 中跳到上一个分支/Jump to the previous branch in /tree",
+    "mode": "full"
+  },
+  {
+    "from": "Jump to the next branch in /tree",
+    "to": "在 /tree 中跳到下一个分支/Jump to the next branch in /tree",
+    "mode": "full"
+  },
+  {
+    "from": "Swap /tree between its branch graph and its entry list",
+    "to": "在 /tree 的分支图和条目列表之间切换/Swap /tree between its branch graph and its entry list",
+    "mode": "full"
+  },
+  {
+    "from": "Hold to record speech-to-text",
+    "to": "按住录音并转写为文本/Hold to record speech-to-text",
+    "mode": "full"
+  },
+  {
+    "from": "Toggle speech-to-text recording",
+    "to": "开始或停止语音转文字录音/Toggle speech-to-text recording",
+    "mode": "full"
+  },
+  {
+    "from": "Discover Child Repository",
+    "to": "查找子目录中的仓库/Discover Child Repository",
+    "mode": "full"
+  },
+  {
+    "from": "Outside a repository, scan direct child directories and adopt a single child checkout for the status line, git/PR lookup, and prompt context.",
+    "to": "当前目录不在仓库内时，检查直属子目录。若仅找到一个检出的仓库，就用它显示状态栏、查询 Git 和 PR，并提供提示词上下文。/Outside a repository, scan direct child directories and adopt a single child checkout for the status line, git/PR lookup, and prompt context.",
+    "mode": "full"
+  },
+  {
+    "from": "Provider Icon",
+    "to": "提供商图标/Provider Icon",
+    "mode": "full"
+  },
+  {
+    "from": "In the native composer bar, lead the model name with the provider's icon: the one set in the /model hub (`providerIcons` in models.yml), else Tern's logo for it.",
+    "to": "在原生输入栏的模型名前显示提供商图标。优先使用在 /model 中设置的图标（models.yml 中的 providerIcons），否则使用 Tern 提供的标志。/In the native composer bar, lead the model name with the provider's icon: the one set in the /model hub (`providerIcons` in models.yml), else Tern's logo for it.",
+    "mode": "full"
+  },
+  {
+    "from": "Composer Bar",
+    "to": "输入栏/Composer Bar",
+    "mode": "full"
+  },
+  {
+    "from": "What the native composer bar (Tern's) shows beside the model, effort and Send. The folder, branch and pull request keep their place before the rest and the cost its place after them; the rest show left to right in this order, and when the bar is too narrow, the last ones go first",
+    "to": "设置原生输入栏（Tern）中模型、推理强度和发送按钮旁的项目。文件夹、分支、拉取请求固定在前，费用固定在后。其余项目按所列顺序从左到右显示，空间不足时从末尾开始隐藏。/What the native composer bar (Tern's) shows beside the model, effort and Send. The folder, branch and pull request keep their place before the rest and the cost its place after them; the rest show left to right in this order, and when the bar is too narrow, the last ones go first",
+    "mode": "full"
+  },
+  {
+    "from": "Plan, a goal and its budget, a loop and its limit",
+    "to": "计划、目标及预算、循环及上限/Plan, a goal and its budget, a loop and its limit",
+    "mode": "full"
+  },
+  {
+    "from": "Where the session works; click to move it",
+    "to": "会话的工作目录，点击可更改/Where the session works; click to move it",
+    "mode": "full"
+  },
+  {
+    "from": "The branch and what changed",
+    "to": "当前分支及改动/The branch and what changed",
+    "mode": "full"
+  },
+  {
+    "from": "Pull request",
+    "to": "拉取请求/Pull request",
+    "mode": "full"
+  },
+  {
+    "from": "The branch's pull request",
+    "to": "当前分支的拉取请求/The branch's pull request",
+    "mode": "full"
+  },
+  {
+    "from": "What the session spent",
+    "to": "本次会话的费用/What the session spent",
+    "mode": "full"
+  },
+  {
+    "from": "Plan usage",
+    "to": "套餐用量/Plan usage",
+    "mode": "full"
+  },
+  {
+    "from": "Your subscription's limits",
+    "to": "订阅套餐的限额/Your subscription's limits",
+    "mode": "full"
+  },
+  {
+    "from": "Where you are when off the latest turn",
+    "to": "不在最新一轮时，显示你在会话树中的位置/Where you are when off the latest turn",
+    "mode": "full"
+  },
+  {
+    "from": "Prompt cache",
+    "to": "提示词缓存/Prompt cache",
+    "mode": "full"
+  },
+  {
+    "from": "Whether the next message reads from cache",
+    "to": "下一条消息能否读取缓存/Whether the next message reads from cache",
+    "mode": "full"
+  },
+  {
+    "from": "Cache hit rate",
+    "to": "缓存命中率/Cache hit rate",
+    "mode": "full"
+  },
+  {
+    "from": "Cache reads",
+    "to": "缓存读取/Cache reads",
+    "mode": "full"
+  },
+  {
+    "from": "Cache writes",
+    "to": "缓存写入/Cache writes",
+    "mode": "full"
+  },
+  {
+    "from": "Input tokens",
+    "to": "输入 token 数/Input tokens",
+    "mode": "full"
+  },
+  {
+    "from": "Output tokens",
+    "to": "输出 token 数/Output tokens",
+    "mode": "full"
+  },
+  {
+    "from": "Time spent",
+    "to": "耗时/Time spent",
+    "mode": "full"
+  },
+  {
+    "from": "How long the agent worked",
+    "to": "代理工作的时长/How long the agent worked",
+    "mode": "full"
+  },
+  {
+    "from": "Extension status",
+    "to": "扩展状态/Extension status",
+    "mode": "full"
+  },
+  {
+    "from": "What extensions report, as one item",
+    "to": "将各扩展报告的状态合并为一项/What extensions report, as one item",
+    "mode": "full"
+  },
+  {
+    "from": "Who shares the session",
+    "to": "共享此会话的成员/Who shares the session",
+    "mode": "full"
+  },
+  {
+    "from": "Viewers of a streamed session",
+    "to": "观看会话直播的用户/Viewers of a streamed session",
+    "mode": "full"
+  },
+  {
+    "from": "Session ID",
+    "to": "会话 ID/Session ID",
+    "mode": "full"
+  },
+  {
+    "from": "Style of separators between segments. Plain layouts (bottom bar, rule chip) draw the powerline styles as a dot",
+    "to": "各段之间的分隔符样式。简洁布局（底栏、分隔线标签）会将 Powerline 分隔符显示为圆点。/Style of separators between segments. Plain layouts (bottom bar, rule chip) draw the powerline styles as a dot",
+    "mode": "full"
+  },
+  {
+    "from": "Image and Audio Eviction Step",
+    "to": "图片和音频移除步长/Image and Audio Eviction Step",
+    "mode": "full"
+  },
+  {
+    "from": "When a conversation holds more images, image bytes or decoded audio than the provider accepts, drop the oldest ones in steps of this percent of the limit. Larger steps drop more at once but rewrite the cached prompt less often; 0 drops exactly what is over, which breaks the prompt cache on every new image or recording past the limit.",
+    "to": "对话中的图片数量、图片字节数或解码后音频量超出提供商限制时，按上限的指定百分比成批移除最早的内容。步长越大，每次移除越多，改写缓存提示词的次数越少。设为 0 时仅移除超出部分，超限后每新增一张图片或一段录音都会使提示词缓存失效。/When a conversation holds more images, image bytes or decoded audio than the provider accepts, drop the oldest ones in steps of this percent of the limit. Larger steps drop more at once but rewrite the cached prompt less often; 0 drops exactly what is over, which breaks the prompt cache on every new image or recording past the limit.",
+    "mode": "full"
+  },
+  {
+    "from": "Drop exactly what is over; a cache break per new image or recording",
+    "to": "仅移除超出部分，每新增一张图片或一段录音都会使缓存失效/Drop exactly what is over; a cache break per new image or recording",
+    "mode": "full"
+  },
+  {
+    "from": "Small steps",
+    "to": "小步移除/Small steps",
+    "mode": "full"
+  },
+  {
+    "from": "Large steps; fewest cache breaks",
+    "to": "大步移除，缓存失效次数最少/Large steps; fewest cache breaks",
+    "mode": "full"
+  },
+  {
+    "from": "Keep Original Image Size",
+    "to": "保留图片原始尺寸/Keep Original Image Size",
+    "mode": "full"
+  },
+  {
+    "from": "Stop resizing large images to 1568px max for model compatibility: attached and @file images keep their original size, which a provider may reject. Images from extension before_agent_start payloads and custom messages stay capped either way. Images that extension context hooks add are not resized, except WebP a model cannot decode, which is re-encoded at full size when on.",
+    "to": "附件和 @file 图片保留原始尺寸，不再为兼容模型缩至最大 1568 像素，提供商可能会拒绝。扩展通过 before_agent_start 或自定义消息传入的图片仍受限制。扩展的上下文钩子添加的图片不缩放；若模型无法解码 WebP，开启此项后会按原尺寸重新编码。/Stop resizing large images to 1568px max for model compatibility: attached and @file images keep their original size, which a provider may reject. Images from extension before_agent_start payloads and custom messages stay capped either way. Images that extension context hooks add are not resized, except WebP a model cannot decode, which is re-encoded at full size when on.",
+    "mode": "full"
+  },
+  {
+    "from": "Maximum width in terminal columns for inline images (default ${Hkt}). Set to 0 for unlimited (bounded only by terminal width).",
+    "to": "内联图片的最大宽度（终端列数）。设为 0 时仅受终端宽度限制。/Maximum width in terminal columns for inline images (default ${Hkt}). Set to 0 for unlimited (bounded only by terminal width).",
+    "mode": "full"
+  },
+  {
+    "from": "Maximum height in terminal rows for inline images (default ${Ukt}). Set to 0 to use only the viewport-based limit (60% of terminal height).",
+    "to": "内联图片的最大高度（终端行数）。设为 0 时仅受可视区域限制（终端高度的 60%）。/Maximum height in terminal rows for inline images (default ${Ukt}). Set to 0 to use only the viewport-based limit (60% of terminal height).",
+    "mode": "full"
+  },
+  {
+    "from": "Maximum number of inline images kept as live terminal graphics (default 8). Older images fall back to a text placeholder via a full redraw once the limit is exceeded. Set to 0 to keep every image (no limit). Terminals using the iTerm2 image protocol always keep every image.",
+    "to": "终端中同时保留的内联图片数量上限（默认 8）。超限时会重绘整个界面，将较早的图片替换为文字占位符。设为 0 则保留全部图片。使用 iTerm2 图片协议的终端始终保留全部图片。/Maximum number of inline images kept as live terminal graphics (default 8). Older images fall back to a text placeholder via a full redraw once the limit is exceeded. Set to 0 to keep every image (no limit). Terminals using the iTerm2 image protocol always keep every image.",
+    "mode": "full"
+  },
+  {
+    "from": "Draw below the shell prompt; settled output goes into terminal scrollback",
+    "to": "在 Shell 提示符下方显示，已完成的输出进入终端滚动历史/Draw below the shell prompt; settled output goes into terminal scrollback",
+    "mode": "full"
+  },
+  {
+    "from": "Alternate screen, composer pinned to the bottom, transcript scrolled in omp",
+    "to": "使用备用屏幕，输入框固定在底部，在 omp 内滚动查看会话记录/Alternate screen, composer pinned to the bottom, transcript scrolled in omp",
+    "mode": "full"
+  },
+  {
+    "from": "Fullscreen Copy on Select",
+    "to": "全屏选中即复制/Fullscreen Copy on Select",
+    "mode": "full"
+  },
+  {
+    "from": "Copy a fullscreen text selection on release (default true).",
+    "to": "全屏选中文本后松开鼠标即复制（默认开启）。/Copy a fullscreen text selection on release (default true).",
+    "mode": "full"
+  },
+  {
+    "from": "Fullscreen Wheel Lines",
+    "to": "全屏滚轮行数/Fullscreen Wheel Lines",
+    "mode": "full"
+  },
+  {
+    "from": "Fullscreen wheel rows per report; zero follows gesture velocity.",
+    "to": "全屏模式下每次滚轮事件滚动的行数，设为 0 时跟随手势速度。/Fullscreen wheel rows per report; zero follows gesture velocity.",
+    "mode": "full"
+  },
+  {
+    "from": "Fullscreen Mouse",
+    "to": "全屏鼠标操作/Fullscreen Mouse",
+    "mode": "full"
+  },
+  {
+    "from": "Use the mouse for transcript selection, scrollbar and wheel. Off leaves selection to the terminal; use keyboard scrolling instead.",
+    "to": "用鼠标选择会话文本、拖动滚动条或滚动页面。关闭后由终端处理文本选择，请改用键盘滚动。/Use the mouse for transcript selection, scrollbar and wheel. Off leaves selection to the terminal; use keyboard scrolling instead.",
+    "mode": "full"
+  },
+  {
+    "from": "Fullscreen Exit Transcript",
+    "to": "退出全屏时保留会话记录/Fullscreen Exit Transcript",
+    "mode": "full"
+  },
+  {
+    "from": "Write the transcript to the normal screen on exit. Off restores the original screen without appending it.",
+    "to": "退出时将会话记录写入普通屏幕。关闭后只恢复原始屏幕，不追加会话记录。/Write the transcript to the normal screen on exit. Off restores the original screen without appending it.",
+    "mode": "full"
+  },
+  {
+    "from": "Fullscreen Scrollbar",
+    "to": "全屏滚动条/Fullscreen Scrollbar",
+    "mode": "full"
+  },
+  {
+    "from": "Show the fullscreen scrollbar when there is overflow (default true).",
+    "to": "全屏模式下内容超出屏幕时显示滚动条（默认开启）。/Show the fullscreen scrollbar when there is overflow (default true).",
+    "mode": "full"
+  },
+  {
+    "from": "Report over OSC 7501 whether the agent is working and on what, waiting on you, done, or failed, and which background jobs run, for terminal tab indicators and agent inboxes",
+    "to": "通过 OSC 7501 报告代理的工作状态、当前任务、是否等待用户操作、完成或失败情况及运行中的后台任务，供终端标签页指示器和代理收件箱使用。/Report over OSC 7501 whether the agent is working and on what, waiting on you, done, or failed, and which background jobs run, for terminal tab indicators and agent inboxes",
+    "mode": "full"
+  },
+  {
+    "from": "Frame Code Blocks",
+    "to": "为代码块添加边框/Frame Code Blocks",
+    "mode": "full"
+  },
+  {
+    "from": "Draw code blocks between a dashed hairline carrying the language and a bare one, instead of literal ``` rows (indented blocks included). Selecting the code rows copies the same text; selecting the whole block copies the hairlines, not ``` fences. Plain terminal only; the native view ignores it.",
+    "to": "用两条细虚线代替代码围栏，顶线标注语言，底线留空，缩进代码块也适用。只选代码行时复制原文；选中整块时复制虚线而非反引号围栏。仅适用于普通终端，原生视图忽略此项。/Draw code blocks between a dashed hairline carrying the language and a bare one, instead of literal ``` rows (indented blocks included). Selecting the code rows copies the same text; selecting the whole block copies the hairlines, not ``` fences. Plain terminal only; the native view ignores it.",
+    "mode": "full"
+  },
+  {
+    "from": "Render Embedded Images and Pages",
+    "to": "显示嵌入的图片和网页/Render Embedded Images and Pages",
+    "mode": "full"
+  },
+  {
+    "from": "Invite the agent to show pictures with <img> and web pages with <iframe>, loading them (remote addresses included) to draw inline on terminals that show graphics",
+    "to": "提示代理用 <img> 展示图片、用 <iframe> 展示网页。在支持图形的终端内加载并显示这些内容，包括远程地址的内容。/Invite the agent to show pictures with <img> and web pages with <iframe>, loading them (remote addresses included) to draw inline on terminals that show graphics",
+    "mode": "full"
+  },
+  {
+    "from": "Show the agent run state in the terminal title's separator \\u2014 an animated spinner while working (a static ':' under WSL and VS Code), '>' when it's your turn, '!' when the agent is waiting on you. Left out in terminals that show the run state themselves over OSC 7501",
+    "to": "用终端标题分隔符表示代理状态：工作时显示动态转圈（WSL 和 VS Code 下为静态冒号），轮到你时显示 >，等待你操作时显示 !。若终端已通过 OSC 7501 显示状态，则省略。/Show the agent run state in the terminal title's separator \\u2014 an animated spinner while working (a static ':' under WSL and VS Code), '>' when it's your turn, '!' when the agent is waiting on you. Left out in terminals that show the run state themselves over OSC 7501",
+    "mode": "full"
+  },
+  {
+    "from": "Terminal Title Prefix",
+    "to": "终端标题前缀/Terminal Title Prefix",
+    "mode": "full"
+  },
+  {
+    "from": "Text put before omp's terminal title (e.g. an emoji per profile, '\\uD83D\\uDD35 \\u03C0 > project'); empty for none. An extension's own title is shown as is",
+    "to": "添加到 omp 终端标题前的文字，例如用不同图标区分配置。留空则不添加，扩展自定义的标题原样显示。/Text put before omp's terminal title (e.g. an emoji per profile, '\\uD83D\\uDD35 \\u03C0 > project'); empty for none. An extension's own title is shown as is",
+    "mode": "full"
+  },
+  {
+    "from": "Glyph set for the working-state spinner in the terminal title \\u2014 centered braille sweep, classic braille sweep, filling moon, single-dot cycle, or ASCII-safe line",
+    "to": "终端标题中工作动画的字符集：居中盲文、经典盲文、月相、单点循环或纯 ASCII 线条。/Glyph set for the working-state spinner in the terminal title \\u2014 centered braille sweep, classic braille sweep, filling moon, single-dot cycle, or ASCII-safe line",
+    "mode": "full"
+  },
+  {
+    "from": "Three-dot \\u2819\\u2838\\u28B0\\u28E0 snake around the full cell, centered on the title (default)",
+    "to": "三个点沿整个字符格游动，与标题居中对齐（默认）/Three-dot \\u2819\\u2838\\u28B0\\u28E0 snake around the full cell, centered on the title (default)",
+    "mode": "full"
+  },
+  {
+    "from": "Classic \\u280B\\u2819\\u2839 sweep, sitting high beside the title",
+    "to": "经典盲文动画，位置略高于标题中心/Classic \\u280B\\u2819\\u2839 sweep, sitting high beside the title",
+    "mode": "full"
+  },
+  {
+    "from": "Link URLs",
+    "to": "链接网址/Link URLs",
+    "mode": "full"
+  },
+  {
+    "from": "Show the target URL in parentheses after named markdown links; off only hides it where terminal hyperlinks make the label clickable",
+    "to": "在带文字的 Markdown 链接后用括号显示目标网址。关闭后，仅当终端支持点击链接文字时才隐藏网址。/Show the target URL in parentheses after named markdown links; off only hides it where terminal hyperlinks make the label clickable",
+    "mode": "full"
+  },
+  {
+    "from": "Remove the standard one-cell horizontal inset from terminal output; message bubbles and tool frames keep their padding",
+    "to": "取消终端输出左右各一格的默认留白，保留消息气泡和工具边框的内边距。/Remove the standard one-cell horizontal inset from terminal output; message bubbles and tool frames keep their padding",
+    "mode": "full"
+  },
+  {
+    "from": "One switch over spinners, shimmer, decorative blink/fade, and the setup and startup splash. Streaming text is unaffected (see Max Frames Per Second). A spinner interval you set still wins",
+    "to": "统一控制转圈、流光、装饰性闪烁和渐变，以及设置和启动时的欢迎动画。不影响流式文本（参见每秒最大帧数）。单独设置的转圈间隔仍优先。/One switch over spinners, shimmer, decorative blink/fade, and the setup and startup splash. Streaming text is unaffected (see Max Frames Per Second). A spinner interval you set still wins",
+    "mode": "full"
+  },
+  {
+    "from": "Spinners at 250 ms, no shimmer, no blink/fade, no setup splash or outro",
+    "to": "转圈间隔 250 毫秒，关闭流光、闪烁、渐变及设置向导的开场和结束动画/Spinners at 250 ms, no shimmer, no blink/fade, no setup splash or outro",
+    "mode": "full"
+  },
+  {
+    "from": "Static spinners and title, no shimmer, no blink/fade, no setup splash or outro",
+    "to": "转圈和标题保持静止，关闭流光、闪烁、渐变及设置向导的开场和结束动画/Static spinners and title, no shimmer, no blink/fade, no setup splash or outro",
+    "mode": "full"
+  },
+  {
+    "from": "Tool Activity",
+    "to": "工具活动/Tool Activity",
+    "mode": "full"
+  },
+  {
+    "from": "How model-initiated tool calls show in the transcript (concise draws one status row per call; the tool-output toggle opens the full card)",
+    "to": "设置会话记录如何显示模型发起的工具调用。简洁模式每次调用只显示一行状态，切换工具输出可展开完整卡片。/How model-initiated tool calls show in the transcript (concise draws one status row per call; the tool-output toggle opens the full card)",
+    "mode": "full"
+  },
+  {
+    "from": "Full tool cards with arguments and output previews",
+    "to": "显示完整工具卡片，包含参数和输出预览/Full tool cards with arguments and output previews",
+    "mode": "full"
+  },
+  {
+    "from": "One row per call: time, status, tool and intent; no arguments or output",
+    "to": "每次调用一行，显示时间、状态、工具和意图，不显示参数或输出/One row per call: time, status, tool and intent; no arguments or output",
+    "mode": "full"
+  },
+  {
+    "from": "Hide tool calls and results from the transcript",
+    "to": "在会话记录中隐藏工具调用和结果/Hide tool calls and results from the transcript",
+    "mode": "full"
+  },
+  {
+    "from": "Usage Lines",
+    "to": "用量行/Usage Lines",
+    "mode": "full"
+  },
+  {
+    "from": "Show usage under assistant replies; Usage Items picks what they hold",
+    "to": "在助手回复下方显示用量，可在“用量项目”中选择显示内容/Show usage under assistant replies; Usage Items picks what they hold",
+    "mode": "full"
+  },
+  {
+    "from": "Usage Items",
+    "to": "用量项目/Usage Items",
+    "mode": "full"
+  },
+  {
+    "from": "Turn items draw one line under the answer that ends a turn; request items draw a row under each request",
+    "to": "轮次项目显示在每轮最终答复下方，请求项目显示在每次请求下方，各占一行/Turn items draw one line under the answer that ends a turn; request items draw a row under each request",
+    "mode": "full"
+  },
+  {
+    "from": "Turn time",
+    "to": "本轮耗时/Turn time",
+    "mode": "full"
+  },
+  {
+    "from": "Prompt to yield, tool calls included",
+    "to": "从提交提示词到代理交还控制权的时长，包括工具调用/Prompt to yield, tool calls included",
+    "mode": "full"
+  },
+  {
+    "from": "Turn tokens",
+    "to": "本轮 token 数/Turn tokens",
+    "mode": "full"
+  },
+  {
+    "from": "Prompt and output tokens of every request",
+    "to": "各次请求的提示词和输出 token 数/Prompt and output tokens of every request",
+    "mode": "full"
+  },
+  {
+    "from": "Turn cost",
+    "to": "本轮费用/Turn cost",
+    "mode": "full"
+  },
+  {
+    "from": "Request time",
+    "to": "请求完成时间/Request time",
+    "mode": "full"
+  },
+  {
+    "from": "When the request finished",
+    "to": "请求完成的时刻/When the request finished",
+    "mode": "full"
+  },
+  {
+    "from": "Request delta",
+    "to": "请求时间差/Request delta",
+    "mode": "full"
+  },
+  {
+    "from": "Prompt to this request (\\u0394)",
+    "to": "从提交提示词到本次请求的时间差（Δ）/Prompt to this request (\\u0394)",
+    "mode": "full"
+  },
+  {
+    "from": "Request duration",
+    "to": "请求耗时/Request duration",
+    "mode": "full"
+  },
+  {
+    "from": "How long this API call took",
+    "to": "本次 API 调用所用的时间/How long this API call took",
+    "mode": "full"
+  },
+  {
+    "from": "Request input",
+    "to": "请求输入量/Request input",
+    "mode": "full"
+  },
+  {
+    "from": "Prompt tokens, cache writes included",
+    "to": "提示词 token 数，含写入缓存的部分/Prompt tokens, cache writes included",
+    "mode": "full"
+  },
+  {
+    "from": "Request output",
+    "to": "请求输出量/Request output",
+    "mode": "full"
+  },
+  {
+    "from": "Request cache",
+    "to": "请求缓存读取量/Request cache",
+    "mode": "full"
+  },
+  {
+    "from": "Cache-read tokens",
+    "to": "从缓存读取的 token 数/Cache-read tokens",
+    "mode": "full"
+  },
+  {
+    "from": "Request TTFT",
+    "to": "请求首个 token 延迟/Request TTFT",
+    "mode": "full"
+  },
+  {
+    "from": "Time to first token",
+    "to": "收到首个 token 所需的时间/Time to first token",
+    "mode": "full"
+  },
+  {
+    "from": "Request speed",
+    "to": "请求速度/Request speed",
+    "mode": "full"
+  },
+  {
+    "from": "Output tokens per second",
+    "to": "每秒输出的 token 数/Output tokens per second",
+    "mode": "full"
+  },
+  {
+    "from": "Request cost",
+    "to": "请求费用/Request cost",
+    "mode": "full"
+  },
+  {
+    "from": "What this API call cost",
+    "to": "本次 API 调用的费用/What this API call cost",
+    "mode": "full"
+  },
+  {
+    "from": "Step Summaries",
+    "to": "步骤摘要/Step Summaries",
+    "mode": "full"
+  },
+  {
+    "from": "Caption each tool-calling step in plain English above its usage row; a step of reads folded into a read group has no row of its own and stays uncaptioned. Each caption sends a small request to the tiny role's model, which may be another provider unless models.offline is on. The request carries the step's text and its tool calls and results, but not your request or the model's thinking.",
+    "to": "在每个调用工具的步骤的用量行上方显示简明英文摘要。合并为一组的读取步骤没有独立用量行，也不显示摘要。每条摘要会向 tiny 角色的模型发送一次小请求；若未开启 models.offline，该模型可能来自其他提供商。请求包含此步骤的文本、工具调用及结果，不含你的请求或模型的思考内容。/Caption each tool-calling step in plain English above its usage row; a step of reads folded into a read group has no row of its own and stays uncaptioned. Each caption sends a small request to the tiny role's model, which may be another provider unless models.offline is on. The request carries the step's text and its tool calls and results, but not your request or the model's thinking.",
+    "mode": "full"
+  },
+  {
+    "from": "Request Status Delay",
+    "to": "请求状态显示延迟/Request Status Delay",
+    "mode": "full"
+  },
+  {
+    "from": "Seconds a reply may show no progress before a line under it explains what its provider request is doing (waiting, retrying, or receiving no data)",
+    "to": "回复持续多少秒无进展后，在其下方说明提供商请求的状态（等待中、重试中或未收到数据）/Seconds a reply may show no progress before a line under it explains what its provider request is doing (waiting, retrying, or receiving no data)",
+    "mode": "full"
+  },
+  {
+    "from": "Move the prompt's bottom border to a separate row so macOS IME preedit cannot displace it. Requires Show Hardware Cursor.",
+    "to": "将输入框下边框移到单独一行，避免 macOS 输入法的预编辑文本挤动边框。需开启“显示硬件光标”。/Move the prompt's bottom border to a separate row so macOS IME preedit cannot displace it. Requires Show Hardware Cursor.",
+    "mode": "full"
+  },
+  {
+    "from": "When /btw gets an actionable request, correction, or preference for the main session, offer a drafted steer in <inject> tags to send with a click or Alt+I (app.btw.inject)",
+    "to": "当 /btw 收到需要主会话处理的请求、纠正或偏好时，用 <inject> 标签拟好引导消息，点击或按 Alt+I（app.btw.inject）即可发送。/When /btw gets an actionable request, correction, or preference for the main session, offer a drafted steer in <inject> tags to send with a click or Alt+I (app.btw.inject)",
+    "mode": "full"
+  },
+  {
+    "from": "/btw and Aside Tern Actions",
+    "to": "/btw 和旁聊的 Tern 操作//btw and Aside Tern Actions",
+    "mode": "full"
+  },
+  {
+    "from": "In Tern, let /btw and aside answers open new blocks, tabs, sessions and files when you ask. They never launch a command in them, or type into, move or close blocks",
+    "to": "在 Tern 中，允许 /btw 和旁聊按你的要求打开新块、标签页、会话和文件。它们不会在其中运行命令，也不会向块内输入内容、移动或关闭块。/In Tern, let /btw and aside answers open new blocks, tabs, sessions and files when you ask. They never launch a command in them, or type into, move or close blocks",
+    "mode": "full"
+  },
+  {
+    "from": "Steering Target",
+    "to": "引导消息发送目标/Steering Target",
+    "mode": "full"
+  },
+  {
+    "from": "What Enter does while the agent works: steer sends the message to the agent; aside answers it right away in the agent's voice, from one side conversation per run, and steers the agent only with requests it must act on (press Enter twice quickly to send straight to the agent)",
+    "to": "代理工作时按 Enter 的行为：steer 直接发给代理；aside 在本次运行专用的旁聊中以代理的口吻即时回复，仅将必须执行的请求转交代理。快速连按两次 Enter 可直接发给代理。/What Enter does while the agent works: steer sends the message to the agent; aside answers it right away in the agent's voice, from one side conversation per run, and steers the agent only with requests it must act on (press Enter twice quickly to send straight to the agent)",
+    "mode": "full"
+  },
+  {
+    "from": "Do not show the mode; a command being typed still shows with Vim Show Command",
+    "to": "隐藏模式指示。若开启“显示 Vim 命令”，仍会显示正在输入的命令。/Do not show the mode; a command being typed still shows with Vim Show Command",
+    "mode": "full"
+  },
+  {
+    "from": "Vim Show Command",
+    "to": "显示 Vim 命令/Vim Show Command",
+    "mode": "full"
+  },
+  {
+    "from": "Show the command being typed in the status line, like Vim's showcmd: 15d before its last d. Shows even when the mode indicator is hidden",
+    "to": "像 Vim 的 showcmd 一样在状态栏显示正在输入的命令，例如输入 15dd 的最后一个 d 前显示 15d。隐藏模式指示时仍会显示。/Show the command being typed in the status line, like Vim's showcmd: 15d before its last d. Shows even when the mode indicator is hidden",
+    "mode": "full"
+  },
+  {
+    "from": "Vim Yanks Copy to Clipboard",
+    "to": "Vim 复制同步到剪贴板/Vim Yanks Copy to Clipboard",
+    "mode": "full"
+  },
+  {
+    "from": "Every Vim yank also copies to the system clipboard, as in Vim with clipboard=unnamed. Off: only \"+y and \"*y do",
+    "to": "Vim 每次复制都同步写入系统剪贴板，等同于 clipboard=unnamed。关闭后仅 \"+y 和 \"*y 写入系统剪贴板。/Every Vim yank also copies to the system clipboard, as in Vim with clipboard=unnamed. Off: only \"+y and \"*y do",
+    "mode": "full"
+  },
+  {
+    "from": "Vim Start Mode",
+    "to": "Vim 初始模式/Vim Start Mode",
+    "mode": "full"
+  },
+  {
+    "from": "Mode each new prompt starts in: at startup, after each message you send, and in dialog text boxes",
+    "to": "启动、发送每条消息后以及打开对话框输入框时使用的初始模式/Mode each new prompt starts in: at startup, after each message you send, and in dialog text boxes",
+    "mode": "full"
+  },
+  {
+    "from": "Type right away; Escape for Normal mode",
+    "to": "直接输入文字，按 Esc 切换到普通模式/Type right away; Escape for Normal mode",
+    "mode": "full"
+  },
+  {
+    "from": "Start on Vim commands; i, a, o and the like to type",
+    "to": "从普通模式开始，按 i、a、o 等进入输入状态/Start on Vim commands; i, a, o and the like to type",
+    "mode": "full"
+  },
+  {
+    "from": "Keep drafts cleared with ${De(\"ctrl+c\")} in local ${Za([\"up\", \"down\"])} history until exit; disabling affects future clears",
+    "to": "按 Ctrl+C 清除的草稿保留在本地历史中，退出前可用上下方向键找回。关闭后只影响今后清除的草稿。/Keep drafts cleared with ${De(\"ctrl+c\")} in local ${Za([\"up\", \"down\"])} history until exit; disabling affects future clears",
+    "mode": "full"
+  },
+  {
+    "from": "What pressing ${De(\"escape\")} twice with an empty editor does: open the transcript rewind selector, open the session tree, or nothing",
+    "to": "输入框为空时连按两次 Esc：打开会话回退选单、打开会话树或不做操作。/What pressing ${De(\"escape\")} twice with an empty editor does: open the transcript rewind selector, open the session tree, or nothing",
+    "mode": "full"
+  },
+  {
+    "from": "Exit Confirmation",
+    "to": "退出确认/Exit Confirmation",
+    "mode": "full"
+  },
+  {
+    "from": "What ${De(\"ctrl+d\")} on an empty editor does before quitting: nothing (quit at once), require a second press within a moment, or ask for confirmation",
+    "to": "输入框为空时按 Ctrl+D：立即退出、要求短时间内再按一次，或弹出确认框。/What ${De(\"ctrl+d\")} on an empty editor does before quitting: nothing (quit at once), require a second press within a moment, or ask for confirmation",
+    "mode": "full"
+  },
+  {
+    "from": "Clear Confirmation",
+    "to": "清空输入确认/Clear Confirmation",
+    "mode": "full"
+  },
+  {
+    "from": "What ${De(\"ctrl+c\")} on a non-empty prompt does before clearing it: nothing (clear at once), require a second press within a moment, or ask for confirmation",
+    "to": "输入框有内容时按 Ctrl+C：立即清空、要求短时间内再按一次，或弹出确认框。/What ${De(\"ctrl+c\")} on a non-empty prompt does before clearing it: nothing (clear at once), require a second press within a moment, or ask for confirmation",
+    "mode": "full"
+  },
+  {
+    "from": "Confirm Stopping a Turn",
+    "to": "停止当前轮次前确认/Confirm Stopping a Turn",
+    "mode": "full"
+  },
+  {
+    "from": "${De(\"escape\")} on a running main-agent turn asks before stopping it; the stop control still stops at once",
+    "to": "主代理工作时按 Esc 需确认后才会停止；使用停止按钮仍会立即停止。/${De(\"escape\")} on a running main-agent turn asks before stopping it; the stop control still stops at once",
+    "mode": "full"
+  },
+  {
+    "from": "Continue Shortcuts",
+    "to": "继续指令快捷输入/Continue Shortcuts",
+    "mode": "full"
+  },
+  {
+    "from": "Submitting exactly one of these resumes the agent without sending a message, interrupting a running turn; unselected ones are sent as normal messages",
+    "to": "只提交下列选中内容之一时，不发送消息，而是中断正在进行的轮次并让代理继续。未选中的内容按普通消息发送。/Submitting exactly one of these resumes the agent without sending a message, interrupting a running turn; unselected ones are sent as normal messages",
+    "mode": "full"
+  },
+  {
+    "from": "Sent as a normal reply while a /guided-goal interview asks questions",
+    "to": "/guided-goal 正在提问时，作为普通回复发送/Sent as a normal reply while a /guided-goal interview asks questions",
+    "mode": "full"
+  },
+  {
+    "from": "Show predicted word completions as inline hints: ${De(\"tab\")} accepts with a space, ${De(\"right\")} without",
+    "to": "在输入框内显示预测补全。按 Tab 接受并添加空格，按右方向键接受但不加空格。/Show predicted word completions as inline hints: ${De(\"tab\")} accepts with a space, ${De(\"right\")} without",
+    "mode": "full"
+  },
+  {
+    "from": "Ask for up to four distinct predictions instead of one, most likely first. The ghost text shows the first one your draft matches; after inserting one, press ${De(\"tab\")} again to pick another. The same single request returns a few more output tokens",
+    "to": "一次请求最多给出四个不同预测，按可能性排序。输入框以淡色显示首个匹配草稿的候选；插入后再按 Tab 可改选其他候选。仍只发一次请求，输出 token 数略有增加。/Ask for up to four distinct predictions instead of one, most likely first. The ghost text shows the first one your draft matches; after inserting one, press ${De(\"tab\")} again to pick another. The same single request returns a few more output tokens",
+    "mode": "full"
+  },
+  {
+    "from": "Prediction Timeout",
+    "to": "预测超时/Prediction Timeout",
+    "mode": "full"
+  },
+  {
+    "from": "How long to wait for a prediction; one that has not arrived by then is no longer shown. Raise it on slow providers where predictions regularly time out",
+    "to": "等待预测结果的时长，超时后不再显示。若提供商响应慢、预测经常超时，可调高此值。/How long to wait for a prediction; one that has not arrived by then is no longer shown. Raise it on slow providers where predictions regularly time out",
+    "mode": "full"
+  },
+  {
+    "from": "When a paste reaches this many lines, offer a menu to wrap it in a code block, wrap it in XML tags, or save it to a file. 0 disables the menu (large pastes still collapse to a chip).",
+    "to": "粘贴内容达到指定行数时，显示菜单，可包成代码块、加 XML 标签或保存到文件。设为 0 可关闭菜单（大段粘贴仍会折叠为标签）。/When a paste reaches this many lines, offer a menu to wrap it in a code block, wrap it in XML tags, or save it to a file. 0 disables the menu (large pastes still collapse to a chip).",
+    "mode": "full"
+  },
+  {
+    "from": "Prefer File for Large Pastes",
+    "to": "大段粘贴优先附加为文件/Prefer File for Large Pastes",
+    "mode": "full"
+  },
+  {
+    "from": "For pastes over this many lines, the large-paste menu lists \"Attach as local file\" first and selects it. 0 keeps the usual order.",
+    "to": "超过指定行数时，将“作为本地文件附加”置于粘贴菜单首位并默认选中。设为 0 保留通常顺序。/For pastes over this many lines, the large-paste menu lists \"Attach as local file\" first and selects it. 0 keeps the usual order.",
+    "mode": "full"
+  },
+  {
+    "from": "Model Scope Notice",
+    "to": "模型范围提示/Model Scope Notice",
+    "mode": "full"
+  },
+  {
+    "from": "On startup, list the models Ctrl+P cycles through when --models or enabledModels scopes them. Quiet Startup still suppresses it.",
+    "to": "如果用 --models 或 enabledModels 限定了范围，启动时列出 Ctrl+P 轮换的模型。静默启动时不显示。/On startup, list the models Ctrl+P cycles through when --models or enabledModels scopes them. Quiet Startup still suppresses it.",
+    "mode": "full"
+  },
+  {
+    "from": "Show the full animated setup splash on normal interactive startup without rerunning setup. Quiet Startup and reduced or no Motion still suppress it.",
+    "to": "常规交互启动时展示完整的设置欢迎动画，但不重新运行向导。静默启动、减少动效或关闭动效时不显示。/Show the full animated setup splash on normal interactive startup without rerunning setup. Quiet Startup and reduced or no Motion still suppress it.",
+    "mode": "full"
+  },
+  {
+    "from": "Notify when the agent finishes a turn or a plan is ready for approval",
+    "to": "代理结束一轮或计划待审批时通知/Notify when the agent finishes a turn or a plan is ready for approval",
+    "mode": "full"
+  },
+  {
+    "from": "Console Notification",
+    "to": "控制台通知/Console Notification",
+    "mode": "full"
+  },
+  {
+    "from": "Notify when an interactive console (bash `pty`) is waiting on you",
+    "to": "交互式控制台（bash pty）等待你操作时通知/Notify when an interactive console (bash `pty`) is waiting on you",
+    "mode": "full"
+  },
+  {
+    "from": "By parent",
+    "to": "按父代理分组/By parent",
+    "mode": "full"
+  },
+  {
+    "from": "Delete char forward (with draft) / exit (empty prompt)",
+    "to": "有草稿时删除光标后的字符，输入框为空时退出/Delete char forward (with draft) / exit (empty prompt)",
+    "mode": "full"
+  },
+  {
+    "from": "Move cursor / browse history (${De(\"up\")} when empty)",
+    "to": "移动光标，输入框为空时按上方向键浏览历史/Move cursor / browse history (${De(\"up\")} when empty)",
+    "mode": "full"
+  },
+  {
+    "from": "Move by word",
+    "to": "按单词移动/Move by word",
+    "mode": "full"
+  },
+  {
+    "from": "Start of line",
+    "to": "移到行首/Start of line",
+    "mode": "full"
+  },
+  {
+    "from": "End of line",
+    "to": "移到行尾/End of line",
+    "mode": "full"
+  },
+  {
+    "from": "Send message",
+    "to": "发送消息/Send message",
+    "mode": "full"
+  },
+  {
+    "from": "New line",
+    "to": "插入换行/New line",
+    "mode": "full"
+  },
+  {
+    "from": "Delete word backwards",
+    "to": "删除前一个单词/Delete word backwards",
+    "mode": "full"
+  },
+  {
+    "from": "Delete to start of line",
+    "to": "删除至行首/Delete to start of line",
+    "mode": "full"
+  },
+  {
+    "from": "Delete to end of line",
+    "to": "删除至行尾/Delete to end of line",
+    "mode": "full"
+  },
+  {
+    "from": "Path completion / accept autocomplete",
+    "to": "补全路径或接受自动补全/Path completion / accept autocomplete",
+    "mode": "full"
+  },
+  {
+    "from": "Cancel autocomplete / interrupt active work",
+    "to": "取消自动补全或中断当前任务/Cancel autocomplete / interrupt active work",
+    "mode": "full"
+  },
+  {
+    "from": "Clear editor (first) / exit (second)",
+    "to": "第一次清空输入框，第二次退出/Clear editor (first) / exit (second)",
+    "mode": "full"
+  },
+  {
+    "from": "Suspend to background",
+    "to": "挂起到后台/Suspend to background",
+    "mode": "full"
+  },
+  {
+    "from": "Scroll the transcript a page (fullscreen screen)",
+    "to": "全屏会话记录翻页/Scroll the transcript a page (fullscreen screen)",
+    "mode": "full"
+  },
+  {
+    "from": "Transcript start / end and follow (fullscreen screen)",
+    "to": "跳到全屏会话记录开头，或跳到末尾并跟随新输出/Transcript start / end and follow (fullscreen screen)",
+    "mode": "full"
+  },
+  {
+    "from": "Cycle role models (slow/default/smol)",
+    "to": "轮换角色模型（slow、default、smol）/Cycle role models (slow/default/smol)",
+    "mode": "full"
+  },
+  {
+    "from": "Cycle role models (backward)",
+    "to": "反向轮换角色模型/Cycle role models (backward)",
+    "mode": "full"
+  },
+  {
+    "from": "Select model (temporary)",
+    "to": "临时选择模型/Select model (temporary)",
+    "mode": "full"
+  },
+  {
+    "from": "Select model (set roles)",
+    "to": "选择模型并设置角色/Select model (set roles)",
+    "mode": "full"
+  },
+  {
+    "from": "Search prompt history",
+    "to": "搜索提示词历史/Search prompt history",
+    "mode": "full"
+  },
+  {
+    "from": "Toggle tool output expansion",
+    "to": "展开或折叠工具输出/Toggle tool output expansion",
+    "mode": "full"
+  },
+  {
+    "from": "Fold / expand the latest aside or /btw note",
+    "to": "折叠或展开最近的旁聊或 /btw 笔记/Fold / expand the latest aside or /btw note",
+    "mode": "full"
+  },
+  {
+    "from": "Fold the newest open aside (empty prompt, Steering Target: aside)",
+    "to": "折叠最近打开的旁聊（输入框为空，且引导目标为 aside）/Fold the newest open aside (empty prompt, Steering Target: aside)",
+    "mode": "full"
+  },
+  {
+    "from": "Cycle tool activity (detailed, concise, hidden)",
+    "to": "切换工具活动显示方式（详细、简洁、隐藏）/Cycle tool activity (detailed, concise, hidden)",
+    "mode": "full"
+  },
+  {
+    "from": "Hide/show a pending ask question",
+    "to": "隐藏或显示待回答的问题/Hide/show a pending ask question",
+    "mode": "full"
+  },
+  {
+    "from": "Toggle thinking block visibility",
+    "to": "显示或隐藏思考内容/Toggle thinking block visibility",
+    "mode": "full"
+  },
+  {
+    "from": "Edit message in external editor",
+    "to": "在外部编辑器中编辑消息/Edit message in external editor",
+    "mode": "full"
+  },
+  {
+    "from": "Retry last failed turn, or abort and retry the request in flight",
+    "to": "重试上次失败的轮次，或中断并重试进行中的请求/Retry last failed turn, or abort and retry the request in flight",
+    "mode": "full"
+  },
+  {
+    "from": "Speech-to-text (push-to-talk): hold to record, release to transcribe",
+    "to": "语音转文字：按住录音，松开转写/Speech-to-text (push-to-talk): hold to record, release to transcribe",
+    "mode": "full"
+  },
+  {
+    "from": "Speech-to-text (push-to-talk) (disabled)",
+    "to": "按住说话转文字（已禁用）/Speech-to-text (push-to-talk) (disabled)",
+    "mode": "full"
+  },
+  {
+    "from": "Start/stop live voice mode (/live)",
+    "to": "开启或关闭实时语音模式（/live）/Start/stop live voice mode (/live)",
+    "mode": "full"
+  },
+  {
+    "from": " (empty editor)",
+    "to": " （输入框为空时）/ (empty editor)",
+    "mode": "full"
+  },
+  {
+    "from": "GitHub issue/PR reference (e.g. `#3164` \\u2192 `pr://`/`issue://`)",
+    "to": "引用 GitHub 议题或拉取请求/GitHub issue/PR reference (e.g. `#3164` \\u2192 `pr://`/`issue://`)",
+    "mode": "full"
+  },
+  {
+    "from": "Prompt actions (copy / undo / move cursor)",
+    "to": "输入框操作（复制、撤销、移动光标）/Prompt actions (copy / undo / move cursor)",
+    "mode": "full"
+  },
+  {
+    "from": "Slash commands",
+    "to": "斜杠命令/Slash commands",
+    "mode": "full"
+  },
+  {
+    "from": "Run bash command",
+    "to": "运行 Bash 命令/Run bash command",
+    "mode": "full"
+  },
+  {
+    "from": "Run bash command (excluded from context)",
+    "to": "运行 Bash 命令（不计入上下文）/Run bash command (excluded from context)",
+    "mode": "full"
+  },
+  {
+    "from": "Run Python in shared kernel",
+    "to": "在共享内核中运行 Python/Run Python in shared kernel",
+    "mode": "full"
+  },
+  {
+    "from": "Run Python (excluded from context)",
+    "to": "运行 Python（不计入上下文）/Run Python (excluded from context)",
+    "mode": "full"
+  },
+  {
+    "from": "Switch to model preset",
+    "to": "切换到模型预设/Switch to model preset",
+    "mode": "full"
+  },
+  {
+    "from": "Invalid or unsafe secret name.",
+    "to": "敏感信息名称无效或不安全。/Invalid or unsafe secret name.",
+    "mode": "full"
+  },
+  {
+    "from": "Saved secret not found.",
+    "to": "找不到已保存的敏感信息。/Saved secret not found.",
+    "mode": "full"
+  },
+  {
+    "from": "Removed @s:${h}",
+    "to": "已移除敏感信息/Removed @s:${h}",
+    "mode": "full"
+  },
+  {
+    "from": "Secret protection is disabled. Change secrets.enabled to add a secret.",
+    "to": "敏感信息保护已关闭。请先启用 secrets.enabled，再添加敏感信息。/Secret protection is disabled. Change secrets.enabled to add a secret.",
+    "mode": "full"
+  },
+  {
+    "from": "Name for the secret",
+    "to": "敏感信息名称/Name for the secret",
+    "mode": "full"
+  },
+  {
+    "from": "Secret value",
+    "to": "敏感信息内容/Secret value",
+    "mode": "full"
+  },
+  {
+    "from": "Overwrite secret?",
+    "to": "覆盖已保存的敏感信息？/Overwrite secret?",
+    "mode": "full"
+  },
+  {
+    "from": "Replace the saved value for @s:${i}?",
+    "to": "替换已保存的值？/Replace the saved value for @s:${i}?",
+    "mode": "full"
+  },
+  {
+    "from": "Secret saved, but it could not be activated in this session.",
+    "to": "敏感信息已保存，但未能在本次会话中启用。/Secret saved, but it could not be activated in this session.",
+    "mode": "full"
+  },
+  {
+    "from": "Saved in agent.db (OS keychain unavailable).",
+    "to": "已保存到 agent.db（系统钥匙串不可用）。/Saved in agent.db (OS keychain unavailable).",
+    "mode": "full"
+  },
+  {
+    "from": "Saved @s:${i}",
+    "to": "已保存敏感信息/Saved @s:${i}",
+    "mode": "full"
+  },
+  {
+    "from": "Could not access saved secrets.",
+    "to": "无法访问已保存的敏感信息。/Could not access saved secrets.",
+    "mode": "full"
+  },
+  {
+    "from": "Session deleted",
+    "to": "会话已删除/Session deleted",
+    "mode": "full"
+  },
+  {
+    "from": "Remember across sessions",
+    "to": "在后续会话中记住此选择/Remember across sessions",
+    "mode": "full"
+  },
+  {
+    "from": "Show less",
+    "to": "收起详情/Show less",
+    "mode": "full"
+  },
+  {
+    "from": "Show all",
+    "to": "显示全部/Show all",
+    "mode": "full"
+  },
+  {
+    "from": "Enter denies and sends your message",
+    "to": "按 Enter 将拒绝调用并发送你的消息/Enter denies and sends your message",
+    "mode": "full"
+  },
+  {
+    "from": "Not a secret",
+    "to": "这不是敏感信息/Not a secret",
+    "mode": "full"
+  },
+  {
+    "from": "Paste it as ordinary text the model can read",
+    "to": "作为普通文本粘贴，模型可读到原文/Paste it as ordinary text the model can read",
+    "mode": "full"
+  },
+  {
+    "from": "Session only \\xB7 type to save",
+    "to": "仅本次会话有效，输入名称即可保存/Session only \\xB7 type to save",
+    "mode": "full"
+  },
+  {
+    "from": "Saves as @s:${K}",
+    "to": "将保存为/Saves as @s:${K}",
+    "mode": "full"
+  },
+  {
+    "from": "Letters, digits, . - _",
+    "to": "可用字母、数字、点、连字符和下划线/Letters, digits, . - _",
+    "mode": "full"
+  },
+  {
+    "from": "Paste as text",
+    "to": "粘贴为普通文本/Paste as text",
+    "mode": "full"
+  },
+  {
+    "from": "Loading more\\u2026",
+    "to": "正在加载更多…/Loading more\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Stop current turn?",
+    "to": "停止当前轮次？/Stop current turn?",
+    "mode": "full"
+  },
+  {
+    "from": "This interrupts the agent's running turn.",
+    "to": "这会中断代理正在进行的轮次。/This interrupts the agent's running turn.",
+    "mode": "full"
+  },
+  {
+    "from": "The paste could not be protected and was not inserted",
+    "to": "无法保护粘贴内容，未插入/The paste could not be protected and was not inserted",
+    "mode": "full"
+  },
+  {
+    "from": "Secret detected${_}",
+    "to": "检测到敏感信息/Secret detected${_}",
+    "mode": "full"
+  },
+  {
+    "from": "Can't save here; clear the name",
+    "to": "此处无法保存，请清空名称/Can't save here; clear the name",
+    "mode": "full"
+  },
+  {
+    "from": "Name gives the secret away",
+    "to": "名称会泄露敏感信息/Name gives the secret away",
+    "mode": "full"
+  },
+  {
+    "from": "Secret \"@s:${I}\" already exists. Replace its stored value?",
+    "to": "已有同名敏感信息，是否替换已保存的值？/Secret \"@s:${I}\" already exists. Replace its stored value?",
+    "mode": "full"
+  },
+  {
+    "from": "Saved secret @s:${I}",
+    "to": "已保存敏感信息/Saved secret @s:${I}",
+    "mode": "full"
+  },
+  {
+    "from": "Protected as ephemeral ${IR(c, P ?? 1)} (this session only)",
+    "to": "已临时保护，仅本次会话有效/Protected as ephemeral ${IR(c, P ?? 1)} (this session only)",
+    "mode": "full"
+  },
+  {
+    "from": "This collab link is read-only \\u2014 prompting is disabled",
+    "to": "此协作链接为只读，无法发送提示词/This collab link is read-only \\u2014 prompting is disabled",
+    "mode": "full"
+  },
+  {
+    "from": "Press ${pn(\"app.clear\", this.ctx.keybindings)} again to clear the prompt",
+    "to": "再按一次清空输入框/Press ${pn(\"app.clear\", this.ctx.keybindings)} again to clear the prompt",
+    "mode": "full"
+  },
+  {
+    "from": "Clear the prompt?",
+    "to": "清空输入框？/Clear the prompt?",
+    "mode": "full"
+  },
+  {
+    "from": "This discards the current draft.",
+    "to": "当前草稿将被丢弃。/This discards the current draft.",
+    "mode": "full"
+  },
+  {
+    "from": "Press ${pn(\"app.exit\", this.ctx.keybindings)} again to exit",
+    "to": "再按一次退出/Press ${pn(\"app.exit\", this.ctx.keybindings)} again to exit",
+    "mode": "full"
+  },
+  {
+    "from": "Exit omp?",
+    "to": "退出 omp？/Exit omp?",
+    "mode": "full"
+  },
+  {
+    "from": "This ends the session and its running work.",
+    "to": "这会结束当前会话及其中正在运行的任务。/This ends the session and its running work.",
+    "mode": "full"
+  },
+  {
+    "from": "Restarting a request is host-only during a collab session",
+    "to": "协作会话中只有主持人能重新发起请求/Restarting a request is host-only during a collab session",
+    "mode": "full"
+  },
+  {
+    "from": "No request in flight",
+    "to": "当前没有进行中的请求/No request in flight",
+    "mode": "full"
+  },
+  {
+    "from": "The request is already being aborted",
+    "to": "正在中止该请求/The request is already being aborted",
+    "mode": "full"
+  },
+  {
+    "from": "/queue is host-only during a collab session",
+    "to": "协作会话中只有主持人能使用 /queue//queue is host-only during a collab session",
+    "mode": "full"
+  },
+  {
+    "from": "Paste cancelled",
+    "to": "已取消粘贴/Paste cancelled",
+    "mode": "full"
+  },
+  {
+    "from": "Audio paste is not supported in this prompt",
+    "to": "此输入框不支持粘贴音频/Audio paste is not supported in this prompt",
+    "mode": "full"
+  },
+  {
+    "from": "Clipboard is empty",
+    "to": "剪贴板为空/Clipboard is empty",
+    "mode": "full"
+  },
+  {
+    "from": "Wrap the text in <attachment> tags, collapsed to a chip",
+    "to": "用 <attachment> 标签包裹文本并折叠为标签块/Wrap the text in <attachment> tags, collapsed to a chip",
+    "mode": "full"
+  },
+  {
+    "from": "Collapse the text to an inline chip",
+    "to": "将文本折叠为行内标签块/Collapse the text to an inline chip",
+    "mode": "full"
+  },
+  {
+    "from": "Insert the raw text into the editor, uncollapsed",
+    "to": "将原文插入编辑器，不折叠/Insert the raw text into the editor, uncollapsed",
+    "mode": "full"
+  },
+  {
+    "from": "Pasted ${t} lines",
+    "to": "粘贴内容/Pasted ${t} lines",
+    "mode": "full"
+  },
+  {
+    "from": "${pn(\"tui.select.cancel\", this.ctx.keybindings)} to paste inline",
+    "to": "按以下快捷键内联粘贴/${pn(\"tui.select.cancel\", this.ctx.keybindings)} to paste inline",
+    "mode": "full"
+  },
+  {
+    "from": "Failed to save paste to a file \\u2014 attached as a text chip instead",
+    "to": "无法将粘贴内容保存到文件，已改为附加文本标签块/Failed to save paste to a file \\u2014 attached as a text chip instead",
+    "mode": "full"
+  },
+  {
+    "from": "Ephemeral secret belongs to another session and was not pasted",
+    "to": "临时敏感信息属于其他会话，未粘贴/Ephemeral secret belongs to another session and was not pasted",
+    "mode": "full"
+  },
+  {
+    "from": "Need at least two role models to cycle.",
+    "to": "至少要设置两个角色模型才能轮换。/Need at least two role models to cycle.",
+    "mode": "full"
+  },
+  {
+    "from": "Tool activity: ${e}",
+    "to": "工具活动/Tool activity: ${e}",
+    "mode": "full"
+  },
+  {
+    "from": "Thinking is off \\u2014 enable thinking to show blocks",
+    "to": "思考功能已关闭，启用后才能显示思考内容/Thinking is off \\u2014 enable thinking to show blocks",
+    "mode": "full"
+  },
+  {
+    "from": "  No matching models",
+    "to": "  没有匹配的模型/  No matching models",
+    "mode": "full"
+  },
+  {
+    "from": "  No models available in this scope",
+    "to": "  当前范围内没有可用模型/  No models available in this scope",
+    "mode": "full"
+  },
+  {
+    "from": "Context ${AT(this.#i)} exceeds this model's limit; picking it compacts first",
+    "to": "上下文超出此模型的上限，选择它将先压缩上下文/Context ${AT(this.#i)} exceeds this model's limit; picking it compacts first",
+    "mode": "full"
+  },
+  {
+    "from": "Delete session?",
+    "to": "删除会话？/Delete session?",
+    "mode": "full"
+  },
+  {
+    "from": "pick what to put on the clipboard",
+    "to": "选择要复制到剪贴板的内容/pick what to put on the clipboard",
+    "mode": "full"
+  },
+  {
+    "from": "No history yet",
+    "to": "暂无历史记录/No history yet",
+    "mode": "full"
+  },
+  {
+    "from": "  No matching models in ${e.label}. Switch to All models to search every provider.",
+    "to": "  此处没有匹配的模型。切换到“全部模型”可搜索所有提供商。/  No matching models in ${e.label}. Switch to All models to search every provider.",
+    "mode": "full"
+  },
+  {
+    "from": "  Using cached model list from ${n}. Live refresh is still pending.",
+    "to": "  正在使用缓存的模型列表，在线刷新尚未完成。/  Using cached model list from ${n}. Live refresh is still pending.",
+    "mode": "full"
+  },
+  {
+    "from": "  Discovery failed: ${t.error}",
+    "to": "  无法获取模型列表/  Discovery failed: ${t.error}",
+    "mode": "full"
+  },
+  {
+    "from": "  Provider unavailable. Using cached model list from ${n}.",
+    "to": "  提供商暂不可用，已使用缓存的模型列表。/  Provider unavailable. Using cached model list from ${n}.",
+    "mode": "full"
+  },
+  {
+    "from": "Enter a name",
+    "to": "请输入名称/Enter a name",
+    "mode": "full"
+  },
+  {
+    "from": "Role \"${e}\" already exists",
+    "to": "该角色已存在/Role \"${e}\" already exists",
+    "mode": "full"
+  },
+  {
+    "from": "No spaces: use - or _ between words",
+    "to": "不能有空格，请用 - 或 _ 分隔单词/No spaces: use - or _ between words",
+    "mode": "full"
+  },
+  {
+    "from": "Start with a letter",
+    "to": "须以英文字母开头/Start with a letter",
+    "mode": "full"
+  },
+  {
+    "from": " (this session)",
+    "to": " （仅本次会话）/ (this session)",
+    "mode": "full"
+  },
+  {
+    "from": "Recently used models${l}",
+    "to": "最近使用的模型/Recently used models${l}",
+    "mode": "full"
+  },
+  {
+    "from": "Role edits: this session",
+    "to": "角色修改仅对本次会话生效/Role edits: this session",
+    "mode": "full"
+  },
+  {
+    "from": "Model roles",
+    "to": "模型角色/Model roles",
+    "mode": "full"
+  },
+  {
+    "from": "All available models${l}",
+    "to": "所有可用模型/All available models${l}",
+    "mode": "full"
+  },
+  {
+    "from": "pick fallback",
+    "to": "选择回退模型/pick fallback",
+    "mode": "full"
+  },
+  {
+    "from": "pick the point to continue from",
+    "to": "选择从哪里继续对话/pick the point to continue from",
+    "mode": "full"
+  },
+  {
+    "from": "This folder",
+    "to": "此文件夹/This folder",
+    "mode": "full"
+  },
+  {
+    "from": "All projects",
+    "to": "所有项目/All projects",
+    "mode": "full"
+  },
+  {
+    "from": "Search sessions in ${$t}\\u2026",
+    "to": "在此位置搜索会话/Search sessions in ${$t}\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "current folder",
+    "to": "当前文件夹/current folder",
+    "mode": "full"
+  },
+  {
+    "from": "all projects",
+    "to": "所有项目/all projects",
+    "mode": "full"
+  },
+  {
+    "from": "No sessions in current folder. Press ${De(\"tab\")} to view all.",
+    "to": "当前文件夹没有会话。按 Tab 查看全部会话。/No sessions in current folder. Press ${De(\"tab\")} to view all.",
+    "mode": "full"
+  },
+  {
+    "from": "Current folder",
+    "to": "当前文件夹/Current folder",
+    "mode": "full"
+  },
+  {
+    "from": "Delete \\u201C${Q(t)}\\u201D? This removes the session file.",
+    "to": "删除此会话？会话文件也将被移除。/Delete \\u201C${Q(t)}\\u201D? This removes the session file.",
+    "mode": "full"
+  },
+  {
+    "from": "Open link",
+    "to": "打开链接/Open link",
+    "mode": "full"
+  },
+  {
+    "from": "Earlier turns",
+    "to": "更早的轮次/Earlier turns",
+    "mode": "full"
+  },
+  {
+    "from": "Whole message",
+    "to": "整条消息/Whole message",
+    "mode": "full"
+  },
+  {
+    "from": "Context ${AT(o.contextTokens)} exceeds the ${AT(a)} limit \\xB7 compacts with the current model, then switches",
+    "to": "上下文超出上限，将先用当前模型压缩，再切换模型/Context ${AT(o.contextTokens)} exceeds the ${AT(a)} limit \\xB7 compacts with the current model, then switches",
+    "mode": "full"
+  },
+  {
+    "from": "No models available",
+    "to": "没有可用模型/No models available",
+    "mode": "full"
+  },
+  {
+    "from": "Model role",
+    "to": "模型角色/Model role",
+    "mode": "full"
+  },
+  {
+    "from": "Spawned by",
+    "to": "启动者/Spawned by",
+    "mode": "full"
+  },
+  {
+    "from": "All agents",
+    "to": "所有代理/All agents",
+    "mode": "full"
+  },
+  {
+    "from": "all agents",
+    "to": "所有代理/all agents",
+    "mode": "full"
+  },
+  {
+    "from": "Selected agent",
+    "to": "所选代理/Selected agent",
+    "mode": "full"
+  },
+  {
+    "from": "selected agent",
+    "to": "所选代理/selected agent",
+    "mode": "full"
+  },
+  {
+    "from": "Search activity\\u2026",
+    "to": "搜索活动…/Search activity\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Open transcript",
+    "to": "打开会话记录/Open transcript",
+    "mode": "full"
+  },
+  {
+    "from": "Read-only advisor transcript",
+    "to": "顾问的只读会话记录/Read-only advisor transcript",
+    "mode": "full"
+  },
+  {
+    "from": "Filter agents\\u2026",
+    "to": "筛选代理…/Filter agents\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Only parked or killed agents can be revived",
+    "to": "只能恢复已挂起或已终止的代理/Only parked or killed agents can be revived",
+    "mode": "full"
+  },
+  {
+    "from": "  No models available \\u2014 configure a provider in /models first.",
+    "to": "  没有可用模型，请先在 /models 中配置提供商。/  No models available \\u2014 configure a provider in /models first.",
+    "mode": "full"
+  },
+  {
+    "from": "New agent",
+    "to": "新建代理/New agent",
+    "mode": "full"
+  },
+  {
+    "from": "session model",
+    "to": "会话模型/session model",
+    "mode": "full"
+  },
+  {
+    "from": "pick model\\u2026",
+    "to": "选择模型…/pick model\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "clear override",
+    "to": "清除覆盖设置/clear override",
+    "mode": "full"
+  },
+  {
+    "from": "agent default",
+    "to": "代理默认值/agent default",
+    "mode": "full"
+  },
+  {
+    "from": "New agent\\u2026",
+    "to": "新建代理…/New agent\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Disabled \\xB7 space to enable",
+    "to": "已禁用，按空格键启用/Disabled \\xB7 space to enable",
+    "mode": "full"
+  },
+  {
+    "from": "Search agents\\u2026",
+    "to": "搜索代理…/Search agents\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "model override",
+    "to": "覆盖模型设置/model override",
+    "mode": "full"
+  },
+  {
+    "from": "New agent \\u2014 describe it and let the architect draft it",
+    "to": "新建代理：描述职责，由架构师起草配置/New agent \\u2014 describe it and let the architect draft it",
+    "mode": "full"
+  },
+  {
+    "from": "Search prompts\\u2026",
+    "to": "搜索提示词…/Search prompts\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Accept compaction point",
+    "to": "确认压缩触发点/Accept compaction point",
+    "mode": "full"
+  },
+  {
+    "from": "Add fallback",
+    "to": "添加回退模型/Add fallback",
+    "mode": "full"
+  },
+  {
+    "from": "Add another",
+    "to": "再添加一个回退模型/Add another",
+    "mode": "full"
+  },
+  {
+    "from": "Preset name ",
+    "to": "预设名称/Preset name ",
+    "mode": "full"
+  },
+  {
+    "from": "New role name ",
+    "to": "新角色名称/New role name ",
+    "mode": "full"
+  },
+  {
+    "from": "Thinking for ",
+    "to": "设置思考层级：/Thinking for ",
+    "mode": "full"
+  },
+  {
+    "from": "fallback chain",
+    "to": "回退链/fallback chain",
+    "mode": "full"
+  },
+  {
+    "from": "Kind roles",
+    "to": "按类型划分的角色/Kind roles",
+    "mode": "full"
+  },
+  {
+    "from": "No models from ${n.label} yet",
+    "to": "该提供商暂无模型/No models from ${n.label} yet",
+    "mode": "full"
+  },
+  {
+    "from": "${se.model.name} does not support ${Ye} effort.",
+    "to": "此模型不支持所选推理强度。/${se.model.name} does not support ${Ye} effort.",
+    "mode": "full"
+  },
+  {
+    "from": "use for selected agents",
+    "to": "用于所选代理/use for selected agents",
+    "mode": "full"
+  },
+  {
+    "from": "task model",
+    "to": "任务模型/task model",
+    "mode": "full"
+  },
+  {
+    "from": "Switch Agent Model",
+    "to": "切换代理模型/Switch Agent Model",
+    "mode": "full"
+  },
+  {
+    "from": "Switch Agent Models",
+    "to": "批量切换代理模型/Switch Agent Models",
+    "mode": "full"
+  },
+  {
+    "from": "No quick roles in the ${g} cycle",
+    "to": "此轮换组没有可快速切换的角色/No quick roles in the ${g} cycle",
+    "mode": "full"
+  },
+  {
+    "from": "Default: Tern's logo for this provider",
+    "to": "默认使用 Tern 内置的提供商标志/Default: Tern's logo for this provider",
+    "mode": "full"
+  },
+  {
+    "from": "Default: the provider's initials",
+    "to": "默认使用提供商名称的首字母/Default: the provider's initials",
+    "mode": "full"
+  },
+  {
+    "from": "Not a picture omp can read: ${v(Z)}",
+    "to": "omp 无法读取此图片/Not a picture omp can read: ${v(Z)}",
+    "mode": "full"
+  },
+  {
+    "from": "Provider icon",
+    "to": "提供商图标/Provider icon",
+    "mode": "full"
+  },
+  {
+    "from": "Choose your own picture",
+    "to": "选择自己的图片/Choose your own picture",
+    "mode": "full"
+  },
+  {
+    "from": "Nothing changed",
+    "to": "没有改动/Nothing changed",
+    "mode": "full"
+  },
+  {
+    "from": "Reading the picture\\u2026",
+    "to": "正在读取图片…/Reading the picture\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Choose a picture",
+    "to": "选择图片/Choose a picture",
+    "mode": "full"
+  },
+  {
+    "from": "Type or drop a path\\u2026",
+    "to": "输入或拖放路径…/Type or drop a path\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "No folders or pictures here",
+    "to": "此处没有文件夹或图片/No folders or pictures here",
+    "mode": "full"
+  },
+  {
+    "from": "user turns",
+    "to": "用户轮次/user turns",
+    "mode": "full"
+  },
+  {
+    "from": "load earlier turns",
+    "to": "加载更早的轮次/load earlier turns",
+    "mode": "full"
+  },
+  {
+    "from": "Rewind here",
+    "to": "回退到此处/Rewind here",
+    "mode": "full"
+  },
+  {
+    "from": "active for this session",
+    "to": "本次会话正在使用/active for this session",
+    "mode": "full"
+  },
+  {
+    "from": "Save label",
+    "to": "保存标签/Save label",
+    "mode": "full"
+  },
+  {
+    "from": "Search entries\\u2026",
+    "to": "搜索条目…/Search entries\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Remove every limit you set; plan limits still apply",
+    "to": "清除你设置的所有限制，套餐限制仍然有效/Remove every limit you set; plan limits still apply",
+    "mode": "full"
+  },
+  {
+    "from": "Select a provider, enter a positive number to cap concurrent LLM requests, or clear it to remove your limit (a plan limit still applies).",
+    "to": "选择提供商，输入正数来限制并发的大模型请求数；清空则移除你设置的限制（套餐限制仍然有效）。/Select a provider, enter a positive number to cap concurrent LLM requests, or clear it to remove your limit (a plan limit still applies).",
+    "mode": "full"
+  },
+  {
+    "from": "Loading the session history\\u2026",
+    "to": "正在加载会话历史…/Loading the session history\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Summarize branch?",
+    "to": "生成分支摘要？/Summarize branch?",
+    "mode": "full"
+  },
+  {
+    "from": "Summarizing branch\\u2026",
+    "to": "正在生成分支摘要…/Summarizing branch\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Delete Session",
+    "to": "删除会话/Delete Session",
+    "mode": "full"
+  },
+  {
+    "from": "Delete cancelled",
+    "to": "已取消删除/Delete cancelled",
+    "mode": "full"
+  },
+  {
+    "from": "Starting sign-in: ${l.name}\\u2026",
+    "to": "正在启动登录流程/Starting sign-in: ${l.name}\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Starting sign-in\\u2026",
+    "to": "正在启动登录流程…/Starting sign-in\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Prompt history could not be saved; this prompt may be unavailable after restart.",
+    "to": "无法保存提示词历史，重启后可能找不到这条提示词。/Prompt history could not be saved; this prompt may be unavailable after restart.",
+    "mode": "full"
+  },
+  {
+    "from": "Plan approved, but compaction was cancelled \\u2014 execution not dispatched. Submit a turn to continue.",
+    "to": "计划已获批准，但上下文压缩已取消，尚未开始执行。提交新消息即可继续。/Plan approved, but compaction was cancelled \\u2014 execution not dispatched. Submit a turn to continue.",
+    "mode": "full"
+  },
+  {
+    "from": "Drop goal?",
+    "to": "放弃目标？/Drop goal?",
+    "mode": "full"
+  },
+  {
+    "from": "Plan review failed: ${L}",
+    "to": "计划审核失败/Plan review failed: ${L}",
+    "mode": "full"
+  },
+  {
+    "from": "Failed to open plan review: ${L}",
+    "to": "无法打开计划审核/Failed to open plan review: ${L}",
+    "mode": "full"
+  },
+  {
+    "from": "Could not restart: the working directory no longer exists. Run /move <dir> first.",
+    "to": "无法重启：工作目录已不存在。请先运行 /move <dir>。/Could not restart: the working directory no longer exists. Run /move <dir> first.",
+    "mode": "full"
+  },
+  {
+    "from": "Still closing\\u2026 (flushing memory backend / network)",
+    "to": "仍在关闭…（正在写入记忆后端并完成网络传输）/Still closing\\u2026 (flushing memory backend / network)",
+    "mode": "full"
+  },
+  {
+    "from": "Create a worktree for this session?",
+    "to": "为此会话创建 Git 工作树？/Create a worktree for this session?",
+    "mode": "full"
+  },
+  {
+    "from": "Work happens on a new wt/* branch; this checkout stays untouched.",
+    "to": "将在新的 wt/* 分支上工作，当前工作副本保持不变。/Work happens on a new wt/* branch; this checkout stays untouched.",
+    "mode": "full"
+  },
+  {
+    "from": "You can change this any time in /settings.",
+    "to": "随时可在 /settings 中更改。/You can change this any time in /settings.",
+    "mode": "full"
+  },
+  {
+    "from": "Kept as your configured value.",
+    "to": "保留当前配置值。/Kept as your configured value.",
+    "mode": "full"
+  },
+  {
+    "from": "${a} has a new default",
+    "to": "此设置有新的默认值/${a} has a new default",
+    "mode": "full"
+  },
+  {
+    "from": "Your setting",
+    "to": "你的设置/Your setting",
+    "mode": "full"
+  },
+  {
+    "from": "New default (was ${z(o, i)})",
+    "to": "新默认值/New default (was ${z(o, i)})",
+    "mode": "full"
+  },
+  {
+    "from": "Try the new default",
+    "to": "试用新默认值/Try the new default",
+    "mode": "full"
+  },
+  {
+    "from": "Keep my setting",
+    "to": "保留我的设置/Keep my setting",
+    "mode": "full"
+  },
+  {
+    "from": "Why try it? ",
+    "to": "为什么值得一试？/Why try it? ",
+    "mode": "full"
+  },
+  {
+    "from": "Discovering available models\\u2026",
+    "to": "正在查找可用模型…/Discovering available models\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Colorblind colors",
+    "to": "色觉障碍友好配色/Colorblind colors",
+    "mode": "full"
+  },
+  {
+    "from": "Browse all\\u2026",
+    "to": "浏览全部…/Browse all\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Pick a theme",
+    "to": "选择主题/Pick a theme",
+    "mode": "full"
+  },
+  {
+    "from": "Move through the list to preview; Enter saves the highlighted choice.",
+    "to": "上下移动即可预览，按 Enter 保存选中的主题。/Move through the list to preview; Enter saves the highlighted choice.",
+    "mode": "full"
+  },
+  {
+    "from": "1 Update automatically",
+    "to": "1 自动更新/1 Update automatically",
+    "mode": "full"
+  },
+  {
+    "from": "2 Notify me",
+    "to": "2 通知我/2 Notify me",
+    "mode": "full"
+  },
+  {
+    "from": "exit setup",
+    "to": "退出设置向导/exit setup",
+    "mode": "full"
+  },
+  {
+    "from": "Setup step",
+    "to": "设置步骤/Setup step",
+    "mode": "full"
+  },
+  {
+    "from": "Starting omp\\u2026",
+    "to": "正在启动 omp…/Starting omp\\u2026",
+    "mode": "full"
+  }
+]

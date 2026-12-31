@@ -130,11 +130,6 @@
     "mode": "full"
   },
   {
-    "from": "Text",
-    "to": "文本/Text",
-    "mode": "full"
-  },
-  {
     "from": "Full mode name \\u2014 NORMAL, INSERT, VISUAL, V-LINE, REPLACE",
     "to": "完整模式名 — NORMAL、INSERT、VISUAL、V-LINE、REPLACE/Full mode name \\u2014 NORMAL, INSERT, VISUAL, V-LINE, REPLACE",
     "mode": "full"

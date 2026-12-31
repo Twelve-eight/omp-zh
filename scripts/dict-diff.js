@@ -11,7 +11,8 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { execSync } = require('child_process');
+const { execFileSync } = require('child_process');
+const { dictFiles, entryKey: key } = require('../lib/dict.js');
 
 const args = process.argv.slice(2);
 const opt = (name) => {
@@ -23,30 +24,20 @@ const verbose = args.includes('--verbose');
 const root = path.join(__dirname, '..');
 process.chdir(root);
 
-let files;
+const git = (...args) => execFileSync('git', args, { encoding: 'utf8', windowsHide: true, maxBuffer: 1 << 28 }).trimEnd();
+let commit, tracked;
 try {
-  files = execSync('git ls-files "dict/*.json" "dict/**/*.json"', { encoding: 'utf8' })
-    .split('\n')
-    .filter(Boolean)
-    .filter((f) => fs.existsSync(f));
-} catch (e) {
-  console.error('git ls-files failed: ' + e.message.split('\n')[0]);
+  commit = git('rev-parse', '--verify', '--end-of-options', `${ref}^{commit}`);
+  tracked = new Set(git('ls-tree', '-r', '--name-only', '-z', commit, '--', 'dict').split('\0').filter(p => p.endsWith('.json')));
+} catch {
+  console.error('Cannot read dictionary revision: ' + ref);
   process.exit(2);
 }
-
-const readRef = (f) => {
-  try {
-    return execSync(`git show ${ref}:${f}`, { encoding: 'utf8', maxBuffer: 1 << 28 });
-  } catch {
-    return null; // file is new in the working tree
-  }
-};
-
-const key = (e) => `${e.mode}|${e.from}`;
+const files = new Set([...tracked, ...dictFiles().map(f => path.relative(root, f).replace(/\\/g, '/'))]);
 const added = [], removed = [], modified = [];
 for (const f of files) {
-  const oldRaw = readRef(f);
-  const newRaw = fs.readFileSync(f, 'utf8');
+  const oldRaw = tracked.has(f) ? git('show', `${commit}:${f}`) : null;
+  const newRaw = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '[]';
   let oldArr = [], newArr;
   try {
     if (oldRaw !== null) oldArr = JSON.parse(oldRaw);

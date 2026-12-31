@@ -165,11 +165,6 @@
     "mode": "full"
   },
   {
-    "from": "Add",
-    "to": "添加/Add",
-    "mode": "full"
-  },
-  {
     "from": "Scope",
     "to": "作用域/Scope",
     "mode": "full"

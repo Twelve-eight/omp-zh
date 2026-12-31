@@ -1,0 +1,182 @@
+[
+  {
+    "from": "Reuse a provider-side session ID for continuity and cache scoping",
+    "to": "复用提供商端的会话 ID，保持会话连续性并限定缓存范围/Reuse a provider-side session ID for continuity and cache scoping",
+    "mode": "full"
+  },
+  {
+    "from": "Override the provider prompt-cache key for this session",
+    "to": "为本次会话指定提供商的提示词缓存键/Override the provider prompt-cache key for this session",
+    "mode": "full"
+  },
+  {
+    "from": "Ignore all configuration, prompts and code the project supplies to omp, and disable LSP; start outside the project and pass --cwd. Relative --config and --extension paths resolve against the agent directory (~/.omp/agent), so prefer absolute ones",
+    "to": "忽略项目提供的所有配置、提示词和代码，并禁用 LSP。请从项目外启动，用 --cwd 指定项目。--config 和 --extension 的相对路径以代理目录（~/.omp/agent）为基准，建议使用绝对路径/Ignore all configuration, prompts and code the project supplies to omp, and disable LSP; start outside the project and pass --cwd. Relative --config and --extension paths resolve against the agent directory (~/.omp/agent), so prefer absolute ones",
+    "mode": "full"
+  },
+  {
+    "from": "Fork a saved session (by ID prefix or path) into a new session",
+    "to": "按 ID 前缀或路径从已保存的会话派生新会话/Fork a saved session (by ID prefix or path) into a new session",
+    "mode": "full"
+  },
+  {
+    "from": "Load an exact allowlisted extension module by absolute path (repeatable)",
+    "to": "按绝对路径加载允许列表中精确匹配的扩展模块（可重复指定）/Load an exact allowlisted extension module by absolute path (repeatable)",
+    "mode": "full"
+  },
+  {
+    "from": "Add a local plugin directory to discovery (repeatable)",
+    "to": "将本地插件目录加入搜索范围（可重复指定）/Add a local plugin directory to discovery (repeatable)",
+    "mode": "full"
+  },
+  {
+    "from": "Headless runs only: end the run with a yield whose data matches this schema (JTD or JSON Schema), inline JSON or a file path; adds the yield tool, also under --no-tools",
+    "to": "仅限无界面运行：用符合指定结构的 yield 数据结束任务。可传入 JTD、JSON Schema 或文件路径；即使指定 --no-tools 也会启用 yield/Headless runs only: end the run with a yield whose data matches this schema (JTD or JSON Schema), inline JSON or a file path; adds the yield tool, also under --no-tools",
+    "mode": "full"
+  },
+  {
+    "from": "With --output-schema: strict (default) fails a result that violates the schema (exit 4); permissive accepts data the yield tool let through after its retries, and warns",
+    "to": "配合 --output-schema 使用：strict（默认）在结果不合规时以状态码 4 退出；permissive 接受 yield 重试后放行的数据并发出警告/With --output-schema: strict (default) fails a result that violates the schema (exit 4); permissive accepts data the yield tool let through after its retries, and warns",
+    "mode": "full"
+  },
+  {
+    "from": "# Start on a saved model preset",
+    "to": "# 使用已保存的模型预设启动/# Start on a saved model preset",
+    "mode": "sub"
+  },
+  {
+    "from": "Omit pre-release Anthropic fields (context_management, beta tool fields, task budgets, thinking.block_binding) for gateways that reject them",
+    "to": "对不支持预发布字段的网关，省略 Anthropic 实验字段（上下文管理、工具、任务预算和思考块绑定）/Omit pre-release Anthropic fields (context_management, beta tool fields, task budgets, thinking.block_binding) for gateways that reject them",
+    "mode": "sub"
+  },
+  {
+    "from": "Umans AI models",
+    "to": "Umans AI 模型/Umans AI models",
+    "mode": "sub"
+  },
+  {
+    "from": "Abliteration uncensored GLM models",
+    "to": "Abliteration 无审查版 GLM 模型/Abliteration uncensored GLM models",
+    "mode": "sub"
+  },
+  {
+    "from": "Kiro agentic IDE models",
+    "to": "Kiro 智能开发环境模型/Kiro agentic IDE models",
+    "mode": "sub"
+  },
+  {
+    "from": "OpenCode Console/OpenCode Go models",
+    "to": "OpenCode Console 与 OpenCode Go 模型/OpenCode Console/OpenCode Go models",
+    "mode": "sub"
+  },
+  {
+    "from": "ClinePass subscription models",
+    "to": "ClinePass 订阅模型/ClinePass subscription models",
+    "mode": "sub"
+  },
+  {
+    "from": "Command Code Provider API models",
+    "to": "Command Code 提供商 API 模型/Command Code Provider API models",
+    "mode": "sub"
+  },
+  {
+    "from": "Charm Hyper inference gateway models",
+    "to": "Charm Hyper 推理网关模型/Charm Hyper inference gateway models",
+    "mode": "sub"
+  },
+  {
+    "from": "Vercel AI Gateway",
+    "to": "Vercel AI 网关/Vercel AI Gateway",
+    "mode": "sub"
+  },
+  {
+    "from": "StepFun global pay-as-you-go models",
+    "to": "阶跃星辰国际站按量计费模型/StepFun global pay-as-you-go models",
+    "mode": "sub"
+  },
+  {
+    "from": "StepFun global Step Plan models",
+    "to": "阶跃星辰国际站 Step Plan 套餐模型/StepFun global Step Plan models",
+    "mode": "sub"
+  },
+  {
+    "from": "StepFun China pay-as-you-go models",
+    "to": "阶跃星辰中国站按量计费模型/StepFun China pay-as-you-go models",
+    "mode": "sub"
+  },
+  {
+    "from": "StepFun China Step Plan models",
+    "to": "阶跃星辰中国站 Step Plan 套餐模型/StepFun China Step Plan models",
+    "mode": "sub"
+  },
+  {
+    "from": "Helmcode private EU inference",
+    "to": "Helmcode 欧盟私有推理服务/Helmcode private EU inference",
+    "mode": "sub"
+  },
+  {
+    "from": "Wafer Serverless (pay-as-you-go)",
+    "to": "Wafer 无服务器推理（按量计费）/Wafer Serverless (pay-as-you-go)",
+    "mode": "sub"
+  },
+  {
+    "from": "Yolo-Auto flat-rate Qwen models",
+    "to": "Yolo-Auto 固定费率通义千问模型/Yolo-Auto flat-rate Qwen models",
+    "mode": "sub"
+  },
+  {
+    "from": "SingularityAPI universal gateway (300+ models)",
+    "to": "SingularityAPI 通用网关（300 多种模型）/SingularityAPI universal gateway (300+ models)",
+    "mode": "sub"
+  },
+  {
+    "from": "SingularityAPI reserved DeepSeek lanes",
+    "to": "SingularityAPI 预留的 DeepSeek 通道/SingularityAPI reserved DeepSeek lanes",
+    "mode": "sub"
+  },
+  {
+    "from": "ArkaneCloud inference models",
+    "to": "ArkaneCloud 推理模型/ArkaneCloud inference models",
+    "mode": "sub"
+  },
+  {
+    "from": "Scaleway Generative APIs models",
+    "to": "Scaleway 生成式 API 模型/Scaleway Generative APIs models",
+    "mode": "sub"
+  },
+  {
+    "from": "Otari AI gateway (workspace models)",
+    "to": "Otari AI 网关（工作区模型）/Otari AI gateway (workspace models)",
+    "mode": "sub"
+  },
+  {
+    "from": "Otari API root (EU or self-hosted, e.g. https://host/api/v1)",
+    "to": "Otari API 根地址（欧盟或自托管，如 https://host/api/v1）/Otari API root (EU or self-hosted, e.g. https://host/api/v1)",
+    "mode": "sub"
+  },
+  {
+    "from": "Verda Inference models",
+    "to": "Verda 推理模型/Verda Inference models",
+    "mode": "sub"
+  },
+  {
+    "from": "Sarvam Token Factory models",
+    "to": "Sarvam Token Factory 模型/Sarvam Token Factory models",
+    "mode": "sub"
+  },
+  {
+    "from": "Keenable web search (optional; keyless public fallback)",
+    "to": "Keenable 网络搜索（可选，无密钥时回退到公共服务）/Keenable web search (optional; keyless public fallback)",
+    "mode": "sub"
+  },
+  {
+    "from": "Sofya web search",
+    "to": "Sofya 网络搜索/Sofya web search",
+    "mode": "sub"
+  },
+  {
+    "from": "TypeSafe System One judgments (auto thinking, unexpected-stop, AI staging, eval judge())",
+    "to": "TypeSafe System One 判断服务（自动思考、意外停止、智能暂存、eval judge()）/TypeSafe System One judgments (auto thinking, unexpected-stop, AI staging, eval judge())",
+    "mode": "sub"
+  }
+]

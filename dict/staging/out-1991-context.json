@@ -1,0 +1,579 @@
+[
+  {
+    "from": "Cancel",
+    "to": "取消/Cancel",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/annotation-review.tsx",
+      "packages/coding-agent/src/ui/dock/working.tsx",
+      "packages/coding-agent/src/ui/fleet/thread.tsx",
+      "packages/coding-agent/src/ui/forms/html-form/model.ts",
+      "packages/coding-agent/src/ui/overlays/panels/ask-dialog.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/move-overlay.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/mcp-add-wizard.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/btw-history-panel.tsx",
+      "packages/coding-agent/src/ui/forms/html-form/swipe-deck.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/hook-dialogs.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/login-dialog.tsx",
+      "packages/coding-agent/src/ui/overlays/advisor-config/advisor-config.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/agents-hub.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/model-hub.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/provider-icon-selector.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/rewind-selector.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/tree-selector.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/plan-review.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/plan-save.tsx",
+      "packages/coding-agent/src/ui/apps/ps-top/ps-top.tsx"
+    ]
+  },
+  {
+    "from": "Copy",
+    "to": "复制/Copy",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/fleet/tangent.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/copy-selector.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/login-dialog.tsx",
+      "packages/coding-agent/src/ui/apps/log-viewer/log-viewer.tsx"
+    ]
+  },
+  {
+    "from": "Retry",
+    "to": "重试/Retry",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/dock/tray.tsx",
+      "packages/coding-agent/src/ui/fleet/tangent.tsx",
+      "packages/coding-agent/src/ui/fleet/thread.tsx",
+      "packages/coding-agent/src/ui/transcript/messages/assistant-message.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/session-selector.tsx",
+      "packages/coding-agent/src/ui/setup/scenes/model.tsx"
+    ]
+  },
+  {
+    "from": "Stop",
+    "to": "停止/Stop",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/composer/composer.tsx",
+      "packages/coding-agent/src/ui/dock/working.tsx",
+      "packages/coding-agent/src/ui/apps/ps-top/ps-top.tsx"
+    ]
+  },
+  {
+    "from": "Select",
+    "to": "选择/Select",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/select-sheet.tsx",
+      "packages/coding-agent/src/ui/apps/standalone-picker.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/hook-selector.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/search-selector.tsx",
+      "packages/coding-agent/src/ui/overlays/advisor-config/advisor-config.tsx"
+    ]
+  },
+  {
+    "from": "Open",
+    "to": "打开/Open",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/dock/tray.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/agents-hub.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/provider-icon-selector.tsx"
+    ]
+  },
+  {
+    "from": "Apply",
+    "to": "应用/Apply",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/advisor-config/advisor-config.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/agents-hub.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/model-hub.tsx"
+    ]
+  },
+  {
+    "from": "Delete",
+    "to": "删除/Delete",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/session-selector.tsx",
+      "packages/coding-agent/src/ui/overlays/advisor-config/advisor-config.tsx"
+    ]
+  },
+  {
+    "from": "Continue",
+    "to": "继续/Continue",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/mcp-add-wizard.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/login-dialog.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/oauth-selector.tsx",
+      "packages/coding-agent/src/ui/setup/scenes/sign-in.tsx"
+    ]
+  },
+  {
+    "from": "Discard",
+    "to": "放弃/Discard",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/annotation-review.tsx"
+    ]
+  },
+  {
+    "from": "Send",
+    "to": "发送/Send",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/btw-history-panel.tsx"
+    ]
+  },
+  {
+    "from": "Add",
+    "to": "添加/Add",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/advisor-config/advisor-config.tsx"
+    ]
+  },
+  {
+    "from": "Filter",
+    "to": "筛选/Filter",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/copy-selector.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/agent-hub.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/tree-selector.tsx"
+    ]
+  },
+  {
+    "from": "History",
+    "to": "历史记录/History",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/history-search.tsx"
+    ]
+  },
+  {
+    "from": "Reload",
+    "to": "重新加载/Reload",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/agents-hub.tsx"
+    ]
+  },
+  {
+    "from": "Clear",
+    "to": "清除/Clear",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/model-hub.tsx"
+    ]
+  },
+  {
+    "from": "Search",
+    "to": "搜索/Search",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/composer/composer.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/model-hub-state.ts",
+      "packages/coding-agent/src/ui/overlays/pickers/agent-hub.tsx"
+    ]
+  },
+  {
+    "from": "Reasoning",
+    "to": "推理能力/Reasoning",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/model-browser.tsx"
+    ]
+  },
+  {
+    "from": "Chat",
+    "to": "对话/Chat",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/model-hub-state.ts",
+      "packages/coding-agent/src/ui/overlays/pickers/model-hub.tsx"
+    ]
+  },
+  {
+    "from": "Changes",
+    "to": "变更/Changes",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/agent-hub.tsx"
+    ]
+  },
+  {
+    "from": "Exit",
+    "to": "退出/Exit",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/apps/ps-top/ps-top.tsx",
+      "packages/coding-agent/src/ui/setup/wizard.tsx"
+    ]
+  },
+  {
+    "from": "Status",
+    "to": "状态/Status",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/extensions-dashboard.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/agents-hub.tsx"
+    ]
+  },
+  {
+    "from": "Use",
+    "to": "使用/Use",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/provider-icon-selector.tsx"
+    ]
+  },
+  {
+    "from": "Edit",
+    "to": "编辑/Edit",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/dock/queue.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/session-selector.tsx"
+    ]
+  },
+  {
+    "from": "Edit",
+    "to": "修改/Edit",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/tools/edit.ts",
+      "packages/coding-agent/src/ui/tools/changes.tsx",
+      "packages/coding-agent/src/ui/tools/edit.tsx"
+    ]
+  },
+  {
+    "from": "Text",
+    "to": "完整名称/Text",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Text",
+    "to": "文本文件/Text",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/apps/git/diff-pane.ts"
+    ]
+  },
+  {
+    "from": "Compact",
+    "to": "压缩上下文/Compact",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ],
+    "after": ",\n        description: \"Compact the session context"
+  },
+  {
+    "from": "Prompt",
+    "to": "重发提示词/Prompt",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Reset",
+    "to": "新建会话/Reset",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ],
+    "after": ", description: \"Start a new session"
+  },
+  {
+    "from": "Branch",
+    "to": "分支与变更/Branch",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Branch",
+    "to": "工作分支/Branch",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/tools/task.tsx"
+    ]
+  },
+  {
+    "from": "Summary",
+    "to": "提交摘要/Summary",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/apps/git/sidebar.tsx"
+    ]
+  },
+  {
+    "from": "Commit",
+    "to": "提交/Commit",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/apps/git/help.tsx",
+      "packages/coding-agent/src/ui/apps/git/sidebar.tsx"
+    ]
+  },
+  {
+    "from": "Show",
+    "to": "展开/Show",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/apps/git/sidebar.tsx"
+    ]
+  },
+  {
+    "from": "Hide",
+    "to": "折叠/Hide",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/apps/git/sidebar.tsx"
+    ]
+  },
+  {
+    "from": "Keys",
+    "to": "快捷键/Keys",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/apps/git/help.tsx"
+    ]
+  },
+  {
+    "from": "Resume",
+    "to": "恢复会话/Resume",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/session-selector.tsx"
+    ]
+  },
+  {
+    "from": "Resume",
+    "to": "继续/Resume",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/pause-screen.tsx"
+    ]
+  },
+  {
+    "from": "Usage",
+    "to": "用量/Usage",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/agent-hub.ts",
+      "packages/coding-agent/src/slash-commands/helpers/usage-report.ts",
+      "packages/coding-agent/src/modes/controllers/selector-views.tsx",
+      "packages/coding-agent/src/ui/styles/panels/usage-dashboard.ts",
+      "packages/coding-agent/src/ui/overlays/pickers/agent-hub.tsx"
+    ]
+  },
+  {
+    "from": "Usage",
+    "to": "用法/Usage",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/cli/usage-cli.ts"
+    ]
+  },
+  {
+    "from": "Fork",
+    "to": "派生会话/Fork",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/session-selector.tsx"
+    ]
+  },
+  {
+    "from": "Review",
+    "to": "核对配置/Review",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/mcp-add-wizard-model.ts"
+    ]
+  },
+  {
+    "from": "Scope",
+    "to": "生效范围/Scope",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/mcp-add-wizard-model.ts",
+      "packages/coding-agent/src/ui/overlays/advisor-config/advisor-config.tsx"
+    ]
+  },
+  {
+    "from": "Local",
+    "to": "本地/Local",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/session-info.tsx"
+    ]
+  },
+  {
+    "from": "Plan",
+    "to": "计划模式/Plan",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/status/segments.ts"
+    ]
+  },
+  {
+    "from": "Context",
+    "to": "上下文窗口/Context",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/model-browser.tsx"
+    ]
+  },
+  {
+    "from": "Thinking",
+    "to": "思考中/Thinking",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/composer/composer.tsx",
+      "packages/coding-agent/src/ui/fleet/tangent.tsx",
+      "packages/coding-agent/src/modes/tray.ts"
+    ]
+  },
+  {
+    "from": "Thinking",
+    "to": "思考层级/Thinking",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/model-hub.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/model-picker.tsx"
+    ]
+  },
+  {
+    "from": "Done",
+    "to": "已完成/Done",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/tools/run.tsx",
+      "packages/coding-agent/src/modes/tray.ts",
+      "packages/coding-agent/src/ui/overlays/pickers/jobs-panel.tsx"
+    ]
+  },
+  {
+    "from": "On",
+    "to": "开/On",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/settings/settings.tsx"
+    ]
+  },
+  {
+    "from": "Off",
+    "to": "关/Off",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/config/model-settings.ts",
+      "packages/coding-agent/src/modes/settings.ts",
+      "packages/coding-agent/src/ui/overlays/pickers/model-picker.tsx",
+      "packages/coding-agent/src/ui/overlays/settings/settings.tsx"
+    ]
+  },
+  {
+    "from": "Auto",
+    "to": "自动/Auto",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/config/service-tier.ts",
+      "packages/coding-agent/src/modes/settings.ts",
+      "packages/coding-agent/src/ui/overlays/pickers/model-picker.tsx"
+    ]
+  },
+  {
+    "from": "Mode",
+    "to": "模式/Mode",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Project",
+    "to": "当前项目/Project",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/panels/extensions.ts",
+      "packages/coding-agent/src/ui/overlays/panels/extensions-dashboard.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/agents-hub.tsx",
+      "packages/coding-agent/src/modes/controllers/selector-controller.ts"
+    ]
+  },
+  {
+    "from": "Native",
+    "to": "内置/Native",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/panels/extensions.ts",
+      "packages/coding-agent/src/ui/overlays/panels/extensions-dashboard.tsx"
+    ]
+  },
+  {
+    "from": "User",
+    "to": "用户级/User",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/panels/extensions.ts",
+      "packages/coding-agent/src/ui/overlays/panels/extensions-dashboard.tsx",
+      "packages/coding-agent/src/ui/overlays/pickers/agents-hub.tsx"
+    ]
+  },
+  {
+    "from": "Bundled",
+    "to": "随附/Bundled",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/pickers/agents-hub.tsx"
+    ]
+  },
+  {
+    "from": "Output",
+    "to": "输出/Output",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/tools/code-cell.ts",
+      "packages/coding-agent/src/ui/styles/tools/shell-viz.ts",
+      "packages/coding-agent/src/ui/styles/tools/bash.ts",
+      "packages/coding-agent/src/ui/styles/tools/debug.ts",
+      "packages/coding-agent/src/ui/tools/task/rows.ts"
+    ]
+  },
+  {
+    "from": "Accept",
+    "to": "补全路径/Accept",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/move-overlay.tsx"
+    ]
+  },
+  {
+    "from": "Confirm",
+    "to": "确认移动/Confirm",
+    "mode": "full",
+    "sources": ["packages/coding-agent/src/ui/overlays/panels/move-overlay.tsx"]
+  },
+  {
+    "from": "Accept  \\u21E5",
+    "to": "补全路径/Accept  \\u21E5",
+    "mode": "full",
+    "sources": ["packages/coding-agent/src/ui/overlays/panels/move-overlay.tsx"]
+  },
+  {
+    "from": "Confirm  ${un(xn(\"tui.select.confirm\", \"enter\"))}",
+    "to": "确认移动/Confirm  ${un(xn(\"tui.select.confirm\", \"enter\"))}",
+    "mode": "full",
+    "sources": ["packages/coding-agent/src/ui/overlays/panels/move-overlay.tsx"]
+  }
+]

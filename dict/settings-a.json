@@ -1580,11 +1580,6 @@
     "mode": "full"
   },
   {
-    "from": "Name",
-    "to": "名称/Name",
-    "mode": "full"
-  },
-  {
     "from": "Release",
     "to": "松开发送/Release",
     "mode": "full"

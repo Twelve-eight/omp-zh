@@ -1,6 +1,6 @@
 {
   "name": "omp-zh",
-  "version": "18.14.0",
+  "version": "19.9.1",
   "private": true,
   "description": "Unofficial Simplified Chinese build of Oh My Pi (omp), the coding agent by can1357/oh-my-pi",
   "license": "MIT",
@@ -22,7 +22,7 @@
     "verify": "node verify.js",
     "gaps": "node scripts/scan-gaps.js",
     "check-dict": "node scripts/check-dict.js",
-    "test": "node scripts/check-dict.js && node test/install.test.js",
+    "test": "node scripts/check-dict.js && node --test test/translate.test.js && node test/install.test.js",
     "release": "node scripts/release.js"
   },
   "keywords": [

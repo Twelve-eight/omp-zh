@@ -885,11 +885,6 @@
     "mode": "full"
   },
   {
-    "from": "Auth",
-    "to": "认证/Auth",
-    "mode": "full"
-  },
-  {
     "from": "Back",
     "to": "返回/Back",
     "mode": "full"
@@ -952,11 +947,6 @@
   {
     "from": "Done",
     "to": "完成/Done",
-    "mode": "full"
-  },
-  {
-    "from": "Edit",
-    "to": "编辑/Edit",
     "mode": "full"
   },
   {
@@ -1197,11 +1187,6 @@
   {
     "from": "Tools",
     "to": "工具/Tools",
-    "mode": "full"
-  },
-  {
-    "from": "Transport",
-    "to": "传输/Transport",
     "mode": "full"
   },
   {

@@ -1,0 +1,610 @@
+[
+  {
+    "from": "  Type to search",
+    "to": "  输入搜索",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "  ${H(n, \"select.confirm\")} to select \\xB7 ${H(n, \"select.cancel\")} to go back",
+    "to": "  ${H(n, \"select.confirm\")} 选择 \\xB7 ${H(n, \"select.cancel\")} 返回",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${H(n, \"select.cancel\")} to go back",
+    "to": "${H(n, \"select.cancel\")} 返回",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "  Click to toggle \\xB7 drag selected items to reorder \\xB7 ${RG(n, [\"left\", \"right\"])} move \\xB7 1-9 place \\xB7 ${u}",
+    "to": "  点击切换 \\xB7 拖动排序 \\xB7 ${RG(n, [\"left\", \"right\"])} 移动 \\xB7 1-9 定位 \\xB7 ${u}",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "  ${[\"Click\", H(n, \"select.confirm\"), RG(n, [\"space\"])].filter((m) => m !== \"\").join(\"/\")} to toggle \\xB7 ${u}",
+    "to": "  ${[\"Click\", H(n, \"select.confirm\"), RG(n, [\"space\"])].filter((m) => m !== \"\").join(\"/\")} 切换 \\xB7 ${u}",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "  ${H(n, \"select.confirm\")} to save \\xB7 ${H(n, \"select.cancel\")} to cancel \\xB7 Clear field to unset",
+    "to": "  ${H(n, \"select.confirm\")} 保存 \\xB7 ${H(n, \"select.cancel\")} 取消 \\xB7 清空即取消设置",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${RG(n, [\"left\", \"right\"])} to switch tabs",
+    "to": "${RG(n, [\"left\", \"right\"])} 切换页签",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${r} to close",
+    "to": "${r} 关闭",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${s} to change \\xB7 ${i} to jump tabs \\xB7 ${r} to exit search",
+    "to": "${s} 修改 \\xB7 ${i} 切换页签 \\xB7 ${r} 退出搜索",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${i} to switch tabs \\xB7 ${f}",
+    "to": "${i} 切换页签 \\xB7 ${f}",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${g} to jump sections",
+    "to": "${g} 跳转分组",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${h} to settings",
+    "to": "${h} 进入设置",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${i} to jump sections \\xB7 ${c}",
+    "to": "${i} 跳转分组 \\xB7 ${c}",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${i} to switch tabs",
+    "to": "${i} 切换页签",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${u} to change \\xB7 ${l} \\xB7 Type to search \\xB7 ${f}",
+    "to": "${u} 修改 \\xB7 ${l} \\xB7 输入搜索 \\xB7 ${f}",
+    "mode": "full",
+    "sources": [
+      "packages/tui/src/term/painters/prefs.ts"
+    ]
+  },
+  {
+    "from": "${Xe(e, Gr(t))}: graph/entries.",
+    "to": "${Xe(e, Gr(t))}: 切换图形和条目",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${Re(\"tui.select.confirm\", \"enter\", e)}: switch.",
+    "to": "${Re(\"tui.select.confirm\", \"enter\", e)}: 切换到此处",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${Md(e, [\"alt+up\", \"alt+down\"])}: previous/next turn.",
+    "to": "${Md(e, [\"alt+up\", \"alt+down\"])}: 上一轮/下一轮",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${t}: previous/next branch.",
+    "to": "${t}: 上一分支/下一分支",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${Re(\"tui.select.pageUp\", \"pageUp\", e)}/${Re(\"tui.select.pageDown\", \"pageDown\", e)} (${Md(e, [\"left\", \"right\"])}): page.",
+    "to": "${Re(\"tui.select.pageUp\", \"pageUp\", e)}/${Re(\"tui.select.pageDown\", \"pageDown\", e)} (${Md(e, [\"left\", \"right\"])}): 翻页",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${Md(e, [\"home\", \"end\"])}: first/last item.",
+    "to": "${Md(e, [\"home\", \"end\"])}: 首项/末项",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${Xe(e, \"shift+enter\")}: summarize & switch.",
+    "to": "${Xe(e, \"shift+enter\")}: 生成摘要并切换",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${Xe(e, \"shift+l\")}: label.",
+    "to": "${Xe(e, \"shift+l\")}: 设置标签",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${Xe(e, \"ctrl+o\")}: filter.",
+    "to": "${Xe(e, \"ctrl+o\")}: 筛选",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${Md(e, [\"alt+d\", \"alt+t\", \"alt+u\", \"alt+l\", \"alt+a\"])}: filter.",
+    "to": "${Md(e, [\"alt+d\", \"alt+t\", \"alt+u\", \"alt+l\", \"alt+a\"])}: 筛选",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "Type to search",
+    "to": "输入搜索",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "Label (empty to remove):",
+    "to": "标签（留空删除）：",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${u}: save  ${Re(\"tui.select.cancel\", \"escape\", o)}: cancel",
+    "to": "${u}: 保存  ${Re(\"tui.select.cancel\", \"escape\", o)}: 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "No entries found",
+    "to": "暂无条目",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "No entries match search \"${i.field.text}\"",
+    "to": "没有匹配的条目：\"${i.field.text}\"",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "Press ${Xe(o, \"backspace\")} to clear the search",
+    "to": "按 ${Xe(o, \"backspace\")} 清空搜索",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${i.total} entries hidden by the current filter ${i.filterLabel.trim() || \"[default]\"}",
+    "to": "${i.total} 条记录被当前筛选条件隐藏 ${i.filterLabel.trim() || \"[default]\"}",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "Press ${Xe(o, \"alt+a\")} to show all, ${Xe(o, \"alt+d\")} for default",
+    "to": "按 ${Xe(o, \"alt+a\")} 显示全部，${Xe(o, \"alt+d\")} 恢复默认筛选",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/tree.ts"
+    ]
+  },
+  {
+    "from": "${u} \\u2014 ${d} assigns, ${h} cancels",
+    "to": "${u} \\u2014 ${d} 分配， ${h} 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${i.label} \\xB7 not configured",
+    "to": "${i.label} \\xB7 未配置",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${i.label} \\xB7 refreshing model list\\u2026",
+    "to": "${i.label} \\xB7 正在刷新模型列表\\u2026",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${i.label} \\xB7 ${i.annotation ?? \"0\"} models${l}",
+    "to": "${i.label} \\xB7 ${i.annotation ?? \"0\"} 个模型${l}",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${L} cycle:",
+    "to": "${L} 轮换:",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "  ${L} cycle is empty \\u2014 press c on a role to add it",
+    "to": "  ${L} 轮换列表为空，在角色上按 c 添加",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "  ${d} models in catalog:",
+    "to": "  ${d} 个可选模型：",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "Kind:",
+    "to": "类别：",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${n} ${RTe(d) ? \"accept\" : \"set\"} compaction point \\xB7 ${o} cancel",
+    "to": "${n} ${RTe(d) ? \"accept\" : \"set\"} 压缩位置 \\xB7 ${o} 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${n} save preset \\xB7 ${o} cancel",
+    "to": "${n} 保存预设 \\xB7 ${o} 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${n} create + pick model \\xB7 ${o} cancel",
+    "to": "${n} 新建并选择模型 \\xB7 ${o} 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${u} choose \\xB7 ${n} assign/clear \\xB7 ${o} cancel",
+    "to": "${u} 选择 \\xB7 ${n} 分配/清除 \\xB7 ${o} 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${u} save scope \\xB7 ${n} choose \\xB7 ${o} cancel",
+    "to": "${u} 保存范围 \\xB7 ${n} 选择 \\xB7 ${o} 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${u} thinking level \\xB7 ${n} apply \\xB7 ${o} keep",
+    "to": "${u} 思考层级 \\xB7 ${n} 应用 \\xB7 ${o} 保持",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${l} models \\xB7 ${r} providers \\xB7 type to search \\xB7 ${c} kind \\xB7 ${o} cancel",
+    "to": "${l} 选模型 \\xB7 ${r} 选提供商 \\xB7 输入搜索 \\xB7 ${c} 类别 \\xB7 ${o} 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${r} models \\xB7 ${i} providers \\xB7 type to search \\xB7 ${c} kind \\xB7 ${o} cancel",
+    "to": "${r} 选模型 \\xB7 ${i} 选提供商 \\xB7 输入搜索 \\xB7 ${c} 类别 \\xB7 ${o} 取消",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${r} providers \\xB7 ${l} roles \\xB7 ${c} tabs${u ? ` \\xB7 ${Md(e, [\"ctrl+left\", \"ctrl+right\"])} preset` : \"\"} \\xB7 ${o} close",
+    "to": "${r} 选提供商 \\xB7 ${l} 角色 \\xB7 ${c} 切页${u ? ` \\xB7 ${Md(e, [\"ctrl+left\", \"ctrl+right\"])} preset` : \"\"} \\xB7 ${o} 关闭",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${r} rows \\xB7 ${n} pick \\xB7 type to search \\xB7 ${i} providers \\xB7 ${o} close",
+    "to": "${r} 移动 \\xB7 ${n} 选中 \\xB7 输入搜索 \\xB7 ${i} 选提供商 \\xB7 ${o} 关闭",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": " \\xB7 k compaction limit",
+    "to": " \\xB7 k 压缩阈值",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": " \\xB7 t thinking",
+    "to": " \\xB7 t 思考层级",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${r} rows \\xB7 ${n} replace \\xB7 f add another \\xB7 x remove${P}${x} \\xB7 [/] reorder \\xB7 ${i} providers",
+    "to": "${r} 移动 \\xB7 ${n} 替换 \\xB7 f 再添加一个 \\xB7 x 移除${P}${x} \\xB7 [/] 排序 \\xB7 ${i} 选提供商",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${r} rows \\xB7 ${Md(e, [\"enter\", \"f\"])} add fallback \\xB7 x clear chain \\xB7 ${i} providers",
+    "to": "${r} 移动 \\xB7 ${Md(e, [\"enter\", \"f\"])} 添加备用模型 \\xB7 x 清空备用链 \\xB7 ${i} 选提供商",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${r} rows \\xB7 ${n} new model/provider fallback chain \\xB7 ${i} providers",
+    "to": "${r} 移动 \\xB7 ${n} 新建模型或提供商备用链 \\xB7 ${i} 选提供商",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": " \\xB7 s save preset",
+    "to": " \\xB7 s 保存预设",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${r} rows \\xB7 ${n} pick \\xB7 f fallback \\xB7 x clear${R}${x} \\xB7 c cycle \\xB7 [/] reorder \\xB7 n new${L}${E}",
+    "to": "${r} 移动 \\xB7 ${n} 选中 \\xB7 f 备用 \\xB7 x 清除${R}${x} \\xB7 c 轮换 \\xB7 [/] 排序 \\xB7 n 新建${L}${E}",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${n} log in \\xB7 ${r} providers \\xB7 ${o} close",
+    "to": "${n} 登录 \\xB7 ${r} 选提供商 \\xB7 ${o} 关闭",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${r} providers \\xB7 ${o} close",
+    "to": "${r} 选提供商 \\xB7 ${o} 关闭",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${l} models \\xB7 ${r} providers \\xB7 type to search \\xB7 ${c} kind${m} \\xB7 ${o} close",
+    "to": "${l} 选模型 \\xB7 ${r} 选提供商 \\xB7 输入搜索 \\xB7 ${c} 类别${m} \\xB7 ${o} 关闭",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "${n} assign roles \\xB7 ${r} models \\xB7 ${i} providers \\xB7 type to search \\xB7 ${c} kind${m} \\xB7 ${o} close",
+    "to": "${n} 分配角色 \\xB7 ${r} 选模型 \\xB7 ${i} 选提供商 \\xB7 输入搜索 \\xB7 ${c} 类别${m} \\xB7 ${o} 关闭",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/styles/pickers/model-hub.ts"
+    ]
+  },
+  {
+    "from": "Dangerously Enable In-Band Text Tool Calls",
+    "to": "高风险：允许执行回复文本中的工具调用/Dangerously Enable In-Band Text Tool Calls",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ],
+    "mode": "full"
+  },
+  {
+    "from": "Run tool calls a model writes as text instead of calling the tool: DeepSeek, Kimi K2 and Qwen-on-Ollama calls, tool calling for models without tool support (see Tool Calling Mode), and edit payloads written in a reply. Danger: a file, web page or image can get the model to write out a call, and omp cannot tell it from one the model meant. Off, such calls are reported as failed and the first one asks whether to enable them for that model, unless it has made a regular tool call before; set this to false yourself to never be asked. /text-tools switches the current model. A call without the intent its tool asks for is refused even if this is on. Project settings cannot set this",
+    "to": "危险：启用后，模型写在普通回复中的工具调用也可能执行，包括编辑指令。文件、网页或图片可诱导模型输出调用，omp 无法判断其真实意图。关闭时此类调用按失败处理；未使用过常规工具调用的模型首次触发时会询问。手动设为 false 可停用询问。用 /text-tools 切换当前模型。缺少工具要求的意图仍会被拒绝，项目配置无权启用此项。/Run tool calls a model writes as text instead of calling the tool: DeepSeek, Kimi K2 and Qwen-on-Ollama calls, tool calling for models without tool support (see Tool Calling Mode), and edit payloads written in a reply. Danger: a file, web page or image can get the model to write out a call, and omp cannot tell it from one the model meant. Off, such calls are reported as failed and the first one asks whether to enable them for that model, unless it has made a regular tool call before; set this to false yourself to never be asked. /text-tools switches the current model. A call without the intent its tool asks for is refused even if this is on. Project settings cannot set this",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ],
+    "mode": "full"
+  },
+  {
+    "from": "Apply Tool Changes Immediately",
+    "to": "立即应用工具变更/Apply Tool Changes Immediately",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ],
+    "mode": "full"
+  },
+  {
+    "from": "Enabling, disabling or connecting tools and MCP servers reaches the model at once. Each change rewrites the cached prompt prefix, so the next request pays full input price (a prompt cache break). Off holds changes while the cache is warm and tells the model what changed; they apply at the next refresh, compaction, or /reload. Models whose prompt cache does not expire apply changes immediately either way.",
+    "to": "启用、禁用或连接工具和 MCP 服务器后立即通知模型，下一次请求会失去提示词缓存，按完整输入计费。关闭后，缓存有效期间只告知变化，待刷新、压缩或 /reload 时应用。缓存永不过期的模型始终立即应用。/Enabling, disabling or connecting tools and MCP servers reaches the model at once. Each change rewrites the cached prompt prefix, so the next request pays full input price (a prompt cache break). Off holds changes while the cache is warm and tells the model what changed; they apply at the next refresh, compaction, or /reload. Models whose prompt cache does not expire apply changes immediately either way.",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ],
+    "mode": "full"
+  },
+  {
+    "from": "Snapcompact Recovery Reminder",
+    "to": "压缩后提醒查阅历史/Snapcompact Recovery Reminder",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ],
+    "mode": "full"
+  },
+  {
+    "from": "After SnapCompact, remind the model that it can grep and read earlier tool calls and output at history://current/archive",
+    "to": "SnapCompact 压缩后提醒模型，可在 history://current/archive 中搜索和阅读先前的工具调用及输出。/After SnapCompact, remind the model that it can grep and read earlier tool calls and output at history://current/archive",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ],
+    "mode": "full"
+  },
+  {
+    "from": "Tool Calling Mode",
+    "to": "工具调用模式/Tool Calling Mode",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ],
+    "mode": "full"
+  },
+  {
+    "from": "Use GLM-style in-band tool calls.",
+    "to": "使用 GLM 格式的文本内工具调用/Use GLM-style in-band tool calls.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ]
+  },
+  {
+    "from": "Use Hermes-style in-band tool calls.",
+    "to": "使用 Hermes 格式的文本内工具调用/Use Hermes-style in-band tool calls.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ]
+  },
+  {
+    "from": "Use Kimi-style in-band tool calls.",
+    "to": "使用 Kimi 格式的文本内工具调用/Use Kimi-style in-band tool calls.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ]
+  },
+  {
+    "from": "Use generic XML in-band tool calls.",
+    "to": "使用通用 XML 格式的文本内工具调用/Use generic XML in-band tool calls.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ]
+  },
+  {
+    "from": "Use Anthropic-style in-band tool calls.",
+    "to": "使用 Anthropic 格式的文本内工具调用/Use Anthropic-style in-band tool calls.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ]
+  },
+  {
+    "from": "Use DeepSeek-style in-band tool calls.",
+    "to": "使用 DeepSeek 格式的文本内工具调用/Use DeepSeek-style in-band tool calls.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ]
+  },
+  {
+    "from": "Use Harmony-style in-band tool calls.",
+    "to": "使用 Harmony 格式的文本内工具调用/Use Harmony-style in-band tool calls.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/session/context-settings.ts"
+    ]
+  }
+]

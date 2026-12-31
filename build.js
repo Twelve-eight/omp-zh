@@ -11,7 +11,7 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const { rebuild } = require('./lib/rebuild.js');
-const { translate } = require('./lib/translate.js');
+const { translate, compileDictionary } = require('./lib/translate.js');
 const { loadDict } = require('./lib/dict.js');
 const { loadModules, moduleName, moduleSource, asciiEscape, comparedLiterals, argumentLiterals } = require('./lib/bundle.js');
 const { scan: scanOverTranslation } = require('./lib/overtranslation.js');
@@ -35,9 +35,13 @@ if (!fs.existsSync(SRC)) {
   console.error(`official executable not found: ${SRC}\nrun: node scripts/fetch-upstream.js ${version}`);
   process.exit(2);
 }
-const { patches, moduleCount } = require(patchFile);
+const { patches, moduleCount, officialSha256, displayOnly } = require(patchFile);
 
 const buf = fs.readFileSync(SRC);
+if (officialSha256 && crypto.createHash('sha256').update(buf).digest('hex') !== officialSha256) {
+  console.error(`Official SHA-256 mismatch for ${version}; fetch the release again.`);
+  process.exit(1);
+}
 const { mods } = loadModules(buf);
 console.log('Module count:', mods.length);
 if (moduleCount && mods.length !== moduleCount) {
@@ -51,7 +55,9 @@ console.log('Dictionary entries:', dict.length);
 const newContents = [];
 let transCount = 0;
 let patchedCount = 0;
+const compiled = compileDictionary(dict);
 mods.forEach((m, idx) => {
+  if (!patches[idx] && !moduleName(m).endsWith('.js')) return;
   let code = moduleSource(m);
   let modified = false;
   if (patches[idx]) {
@@ -60,7 +66,7 @@ mods.forEach((m, idx) => {
     modified = true;
   }
   if (moduleName(m).endsWith('.js')) {
-    const { code: out, count } = translate(code, dict);
+    const { code: out, count } = translate(code, compiled, { displayOnly });
     if (count > 0) {
       code = out;
       transCount += count;
@@ -72,7 +78,7 @@ mods.forEach((m, idx) => {
 console.log(`Applied ${patchedCount} patches, translated ${transCount} literals.`);
 
 const compared = comparedLiterals(mods);
-const offenders = dict.filter((e) => compared.has(e.from)).map((e) => e.from);
+const offenders = dict.filter((e) => !e.sources && compared.has(e.from)).map((e) => e.from);
 if (offenders.length) {
   console.error('GATE FAIL: ' + offenders.length + ' dictionary entries collide with compared/cased literals:');
   offenders.slice(0, 40).forEach((o) => console.error('  ! ' + JSON.stringify(o)));

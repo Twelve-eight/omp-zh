@@ -1,0 +1,397 @@
+[
+  {
+    "from": "Approve and execute",
+    "to": "批准并清空上下文执行/Approve and execute",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Approve and compact context",
+    "to": "批准并压缩上下文执行/Approve and compact context",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Start fresh with just the plan",
+    "to": "清空当前上下文，只带计划开始执行/Start fresh with just the plan",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Summarize this conversation, then execute",
+    "to": "先总结当前对话，再按计划执行/Summarize this conversation, then execute",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Refine plan",
+    "to": "修改计划/Refine plan",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Approve and keep context (${h})",
+    "to": "批准并保留上下文/Approve and keep context (${h})",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Context is over ${En}% full",
+    "to": "上下文占用已超过限制/Context is over ${En}% full",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Allow once",
+    "to": "仅允许这一次/Allow once",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Always for this session",
+    "to": "本会话内同类更改不再询问/Always for this session",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Refine",
+    "to": "修改计划/Refine",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/plan-review.tsx"
+    ]
+  },
+  {
+    "from": "Approve",
+    "to": "批准/Approve",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/plan-review.tsx",
+      "packages/coding-agent/src/ui/overlays/panels/approval-dialog.tsx"
+    ]
+  },
+  {
+    "from": "Approve Once",
+    "to": "仅批准这一次/Approve Once",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/approval-dialog.tsx"
+    ]
+  },
+  {
+    "from": "Deny",
+    "to": "拒绝/Deny",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/approval-dialog.tsx",
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "${M} Remember across sessions",
+    "to": "${M} 在后续会话中记住此选择/Remember across sessions",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/overlays/panels/approval-dialog.tsx"
+    ]
+  },
+  {
+    "from": "\\uD83D\\uDCBE Your agent wants to save \\`${n.path}\\` to your config.",
+    "to": "代理请求保存配置（重启后仍有效）。若选本会话免询问，之后保存及临时更改均免询问。/Save to config: \\`${n.path}\\`",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "\\u2699\\uFE0F Your agent wants to change \\`${n.path}\\` for this session.",
+    "to": "代理请求临时修改配置（仅本次会话）。/Change for this session: \\`${n.path}\\`",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "\n\\u26A0\\uFE0F Overridden by your ${n.shadowedBy}: the saved value won't take effect here.",
+    "to": "\\n注意：已被 ${n.shadowedBy} 覆盖，保存后不会在此处生效。/Saved value overridden here.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/interactive-mode.ts"
+    ]
+  },
+  {
+    "from": "Alias for clear",
+    "to": "同 clear，清除已保存的记忆/Alias for clear",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/slash-commands/builtin-lifecycle.ts"
+    ]
+  },
+  {
+    "from": "Memory cleared.",
+    "to": "已清除代理记忆。/Memory cleared.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/slash-commands/builtin-lifecycle.ts"
+    ]
+  },
+  {
+    "from": "Auto Update",
+    "to": "官方英文版自动更新（汉化版不执行）/Auto Update",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Install omp updates in the background on startup; the next launch runs the new version",
+    "to": "此项只影响共用配置的官方英文版。汉化版不自动替换程序，请从 omp-zh Releases 更新。/Official builds only. Update omp-zh via Releases.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Check for and install updates",
+    "to": "查询上游版本（--check）或更新插件（--plugins）；汉化版请从 omp-zh Releases 更新。/Check upstream or update plugins",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/cli/command-help.ts"
+    ]
+  },
+  {
+    "from": "Compact",
+    "to": "压缩上下文/Compact",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/session/settings.ts"
+    ]
+  },
+  {
+    "from": "Centered",
+    "to": "居中/Centered",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Clock",
+    "to": "时钟/Clock",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Concise",
+    "to": "精简/Concise",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Cost",
+    "to": "会话费用/Cost",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Detailed",
+    "to": "详细/Detailed",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Folder",
+    "to": "工作目录/Folder",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Fullscreen",
+    "to": "全屏/Fullscreen",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Inline",
+    "to": "内嵌/Inline",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Insert",
+    "to": "插入模式/Insert",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Motion",
+    "to": "动画效果/Motion",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Normal",
+    "to": "普通模式/Normal",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Reduced",
+    "to": "减少动画/Reduced",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Screen",
+    "to": "显示模式/Screen",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Slash",
+    "to": "斜杠/Slash",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Static",
+    "to": "静止/Static",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Tokens",
+    "to": "Token 总数/Tokens",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Pipe",
+    "to": "竖线/Pipe",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/modes/settings.ts"
+    ]
+  },
+  {
+    "from": "Auto",
+    "to": "自动/Auto",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/task/settings.ts",
+      "packages/coding-agent/src/tools/browser/settings.ts",
+      "packages/coding-agent/src/session/context-settings.ts",
+      "packages/coding-agent/src/tools/settings.ts",
+      "packages/coding-agent/src/session/settings.ts",
+      "packages/coding-agent/src/mnemopi/settings.ts",
+      "packages/coding-agent/src/disasm/settings.ts",
+      "packages/coding-agent/src/export/ttsr-settings.ts",
+      "packages/coding-agent/src/live/settings.ts"
+    ]
+  },
+  {
+    "from": "On",
+    "to": "开/On",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/task/settings.ts",
+      "packages/coding-agent/src/tools/settings.ts",
+      "packages/coding-agent/src/session/settings.ts",
+      "packages/coding-agent/src/mnemopi/settings.ts",
+      "packages/coding-agent/src/export/ttsr-settings.ts"
+    ]
+  },
+  {
+    "from": "Off",
+    "to": "关/Off",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/task/settings.ts",
+      "packages/coding-agent/src/session/context-settings.ts",
+      "packages/coding-agent/src/tools/settings.ts",
+      "packages/coding-agent/src/session/settings.ts",
+      "packages/coding-agent/src/memory-backend/settings.ts",
+      "packages/coding-agent/src/mnemopi/settings.ts",
+      "packages/coding-agent/src/export/ttsr-settings.ts",
+      "packages/coding-agent/src/utils/title-settings.ts",
+      "packages/coding-agent/src/live/settings.ts",
+      "packages/coding-agent/src/collab/settings.ts"
+    ]
+  },
+  {
+    "from": "Sign in to one or more providers. Press ${se()} when you're done.",
+    "to": "可登录多个提供商，完成后按 ${se()} 返回。/Sign in to one or more providers.",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/setup/scenes/sign-in.tsx"
+    ]
+  },
+  {
+    "from": "${o.scenes[o.index()]?.selectKeys ?? `${T(xn(\"tui.select.up\", \"up\"))}/${T(xn(\"tui.select.down\", \"down\"))}`} select \\xB7 ${T(xn(\"tui.select.confirm\", \"enter\"))} confirm \\xB7 ${T(xn(\"tui.select.cancel\", \"escape\"))} skip \\xB7 ${T(\"ctrl+c\")} ${n}",
+    "to": "${o.scenes[o.index()]?.selectKeys ?? `${T(xn(\"tui.select.up\", \"up\"))}/${T(xn(\"tui.select.down\", \"down\"))}`} 选择/select \\xB7 ${T(xn(\"tui.select.confirm\", \"enter\"))} 确认/confirm \\xB7 ${T(xn(\"tui.select.cancel\", \"escape\"))} 跳过/skip \\xB7 ${T(\"ctrl+c\")} ${n}",
+    "mode": "full",
+    "sources": [
+      "packages/coding-agent/src/ui/setup/wizard.tsx"
+    ]
+  },
+  {
+    "from": "Deny this call  ${un(xn(\"tui.select.cancel\", \"escape\"))}",
+    "to": "拒绝本次调用/Deny this call  ${un(xn(\"tui.select.cancel\", \"escape\"))}",
+    "mode": "full",
+    "sources": ["packages/coding-agent/src/ui/overlays/panels/approval-dialog.tsx"]
+  },
+  {
+    "from": "Approve this call  ${un(RP()[0] ?? \"ctrl+enter\")}",
+    "to": "批准本次调用/Approve this call  ${un(RP()[0] ?? \"ctrl+enter\")}",
+    "mode": "full",
+    "sources": ["packages/coding-agent/src/ui/overlays/panels/approval-dialog.tsx"]
+  }
+]

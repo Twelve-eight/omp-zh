@@ -48,8 +48,9 @@ function trustedDigest(version) {
   }
   try {
     const sums = run('curl', ['-fsSL', '--max-time', '60', `https://github.com/${REPO}/releases/download/v${version}/SHA256SUMS.txt`], 90000);
-    const line = sums.split('\n').find((l) => l.trim().endsWith(ASSET));
-    if (line) return { hex: line.trim().split(/\s+/)[0].toLowerCase(), source: 'official SHA256SUMS.txt' };
+    const line = sums.split(/\r?\n/).map(s => s.trim().split(/\s+\*?/))
+      .find(([hash, name]) => name === ASSET && /^[a-f\d]{64}$/i.test(hash));
+    if (line) return { hex: line[0].toLowerCase(), source: 'official SHA256SUMS.txt' };
   } catch { /* upstream stopped publishing SHA256SUMS.txt in v18.2.1 */ }
   try {
     const rel = api(`repos/${REPO}/releases/tags/v${version}`);
@@ -70,13 +71,13 @@ function fetch(version) {
 
   const url = `https://github.com/${REPO}/releases/download/v${version}/${ASSET}`;
   const mirrors = (process.env.OMP_ZH_MIRRORS || '').split(',').map((s) => s.trim()).filter(Boolean);
-  const tmp = dst + '.part';
+  const tmp = `${dst}.${process.pid}.part`;
   for (const prefix of [...mirrors, '']) {
     fs.rmSync(tmp, { force: true });
-    log('downloading via ' + (prefix || 'github.com'));
+    log('downloading via ' + (prefix ? 'configured mirror' : 'github.com'));
     try {
       run('curl', ['-fL', '--retry', '2', '--connect-timeout', '30', '-o', tmp, prefix + url], 1800000);
-    } catch (e) { log('  failed: ' + e.message); continue; }
+    } catch { log('  transfer failed'); continue; }
     const got = sha256(tmp);
     if (got === hex) {
       fs.renameSync(tmp, dst);
@@ -95,11 +96,16 @@ try {
     const exe = opt('exe');
     let local = null;
     if (exe) {
-      const m = execFileSync(exe, ['--version'], { encoding: 'utf8', timeout: 60000, windowsHide: true }).match(/omp\/([\d.]+)/);
+      const m = execFileSync(exe, ['--version'], { encoding: 'utf8', timeout: 60000, windowsHide: true }).trim().match(/^omp\/(\d+\.\d+\.\d+)$/);
       local = m ? m[1] : null;
     }
     console.log(`latest upstream: ${latest}` + (exe ? `\nlocal ${exe}: ${local || 'unknown'}` : ''));
-    if (exe) console.log(local === latest ? 'up to date' : 'update available');
+    if (exe) {
+      if (!local || !/^\d+\.\d+\.\d+$/.test(latest)) throw Error('cannot compare unrecognized versions');
+      const upstream = latest.split('.').map(Number);
+      const diff = local.split('.').map((n, i) => Number(n) - upstream[i]).find(n => n !== 0);
+      console.log(!diff ? 'up to date' : diff < 0 ? 'update available' : 'local version is newer');
+    }
   } else {
     const want = args.find((a) => !a.startsWith('--')) || 'latest';
     const version = want === 'latest' ? latestVersion() : want.replace(/^v/, '');

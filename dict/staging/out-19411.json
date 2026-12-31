@@ -1,0 +1,762 @@
+[
+  {
+    "from": "Start on a saved model preset (its role models and default thinking level)",
+    "to": "使用已保存的模型预设启动（包含其模型角色和默认思考层级）/Start on a saved model preset (its role models and default thinking level)",
+    "mode": "full"
+  },
+  {
+    "from": "System prompt template (mutually exclusive with --system-prompt)",
+    "to": "系统提示词模板（与 --system-prompt 互斥）/System prompt template (mutually exclusive with --system-prompt)",
+    "mode": "full"
+  },
+  {
+    "from": "Agent name matched by rule `agents` scoping (default \"main\"); changes nothing else",
+    "to": "供规则 `agents` 作用域匹配的代理名称（默认 \"main\"）；不改变其他行为/Agent name matched by rule `agents` scoping (default \"main\"); changes nothing else",
+    "mode": "full"
+  },
+  {
+    "from": "Output mode: text (default), json, rpc, acp, or rpc-ui",
+    "to": "输出模式：text（默认）、json、rpc、acp 或 rpc-ui/Output mode: text (default), json, rpc, acp, or rpc-ui",
+    "mode": "full"
+  },
+  {
+    "from": "Import an Antigravity CLI (agy) session into OMP",
+    "to": "将 Antigravity CLI (agy) 会话导入 OMP/Import an Antigravity CLI (agy) session into OMP",
+    "mode": "full"
+  },
+  {
+    "from": "Open the session with this ID (a lowercase UUID), or start one under it",
+    "to": "按指定 ID（小写 UUID）打开会话，或以此 ID 启动新会话/Open the session with this ID (a lowercase UUID), or start one under it",
+    "mode": "full"
+  },
+  {
+    "from": "Allow only the built-in tools named in --tools; load no MCP, LSP, extensions, custom tools or memory",
+    "to": "仅允许 --tools 指定的内置工具；不加载 MCP、LSP、扩展、自定义工具或记忆/Allow only the built-in tools named in --tools; load no MCP, LSP, extensions, custom tools or memory",
+    "mode": "full"
+  },
+  {
+    "from": "Restrict judge calls to the active model's provider",
+    "to": "将评判调用限制在当前激活模型的提供商内/Restrict judge calls to the active model's provider",
+    "mode": "full"
+  },
+  {
+    "from": "Restrict Spotlight calls to the active model's provider",
+    "to": "将 Spotlight 调用限制在当前激活模型的提供商内/Restrict Spotlight calls to the active model's provider",
+    "mode": "full"
+  },
+  {
+    "from": "Restrict auxiliary services to the active model's provider (not a network firewall)",
+    "to": "将辅助服务限制在当前激活模型的提供商内（并非网络防火墙）/Restrict auxiliary services to the active model's provider (not a network firewall)",
+    "mode": "full"
+  },
+  {
+    "from": "Print mode: before exiting, wait for this run's background jobs and wake the session with each result, even when async.printWake is off; no time limit unless --max-time is set",
+    "to": "打印模式：退出前等待本次运行的后台作业并用各结果唤醒会话，即使 async.printWake 关闭也生效；未设 --max-time 时无时长上限/Print mode: before exiting, wait for this run's background jobs and wake the session with each result, even when async.printWake is off; no time limit unless --max-time is set",
+    "mode": "full"
+  },
+  {
+    "from": "Load a skill file or directory outside discovery (repeatable; loads under --no-skills)",
+    "to": "从自动发现目录外加载技能文件或目录（可重复指定；--no-skills 下仍生效）/Load a skill file or directory outside discovery (repeatable; loads under --no-skills)",
+    "mode": "full"
+  },
+  {
+    "from": "Comma-separated MCP server names; load only these, skipping every other discovered server",
+    "to": "逗号分隔的 MCP 服务器名；仅加载这些服务器，跳过其他已发现的服务器/Comma-separated MCP server names; load only these, skipping every other discovered server",
+    "mode": "full"
+  },
+  {
+    "from": "Milliseconds between spinner frames (default 80, terminal title 250; 0 = static). Overrides tui.spinnerInterval and PI_SPINNER_INTERVAL for this run",
+    "to": "旋转指示器帧间隔毫秒数（默认 80，终端标题 250；0 为静态）。本次运行覆盖 tui.spinnerInterval 与 PI_SPINNER_INTERVAL/Milliseconds between spinner frames (default 80, terminal title 250; 0 = static). Overrides tui.spinnerInterval and PI_SPINNER_INTERVAL for this run",
+    "mode": "full"
+  },
+  {
+    "from": "Draw the composer before startup finishes: on (default; skipped when other flags or a --config overlay would change that frame), off, or force",
+    "to": "启动完成前预先绘制输入框：on（默认；当其他标志或 --config 覆盖层会改变首帧时跳过）、off 或 force/Draw the composer before startup finishes: on (default; skipped when other flags or a --config overlay would change that frame), off, or force",
+    "mode": "full"
+  },
+  {
+    "from": "Export or import stored provider credentials (API keys and OAuth logins) as JSON, or show or set the key that encrypts them",
+    "to": "以 JSON 导出或导入已保存的提供商凭据（API 密钥和 OAuth 登录），或查看/设置加密密钥/Export or import stored provider credentials (API keys and OAuth logins) as JSON, or show or set the key that encrypts them",
+    "mode": "full"
+  },
+  {
+    "from": "Run bash 5.3 on the built-in shell engine (all arguments go to bash)",
+    "to": "在内置 shell 引擎上运行 bash 5.3（所有参数传给 bash）/Run bash 5.3 on the built-in shell engine (all arguments go to bash)",
+    "mode": "full"
+  },
+  {
+    "from": "Install or sync the omp Chrome extension (its native host serves the browser relay), or restart Chrome without its debugging infobar",
+    "to": "安装或同步 omp Chrome 扩展（其本地主机负责浏览器中继），或在无调试信息栏模式下重启 Chrome/Install or sync the omp Chrome extension (its native host serves the browser relay), or restart Chrome without its debugging infobar",
+    "mode": "full"
+  },
+  {
+    "from": "Profile, dump a report bundle, or collect memory stats of a running omp from another terminal (SIGUSR2; results in ~/.omp/reports). Signals only an omp session that advertises the handler in ~/.omp/debug/<pid>.ready. The target's main event loop must come back to answer: a wedged main thread cannot",
+    "to": "从另一终端对运行中的 omp 采样分析、转储报告包或采集内存统计（SIGUSR2；输出到 ~/.omp/reports）。仅向在 ~/.omp/debug/<pid>.ready 声明处理器的会话发信号；目标主事件循环必须可响应，卡死的主线程无法响应/Profile, dump a report bundle, or collect memory stats of a running omp from another terminal (SIGUSR2; results in ~/.omp/reports). Signals only an omp session that advertises the handler in ~/.omp/debug/<pid>.ready. The target's main event loop must come back to answer: a wedged main thread cannot",
+    "mode": "full"
+  },
+  {
+    "from": "Move a folder and its OMP sessions, prompt history, and recaps",
+    "to": "移动文件夹及其关联的 OMP 会话、提示词历史和摘要/Move a folder and its OMP sessions, prompt history, and recaps",
+    "mode": "full"
+  },
+  {
+    "from": "Print the system prompt a fresh session in the current directory sends: settings, skills, rules, context files, extensions and MCP tools included",
+    "to": "打印当前目录新会话发送的完整系统提示词：包含设置、技能、规则、上下文文件、扩展和 MCP 工具/Print the system prompt a fresh session in the current directory sends: settings, skills, rules, context files, extensions and MCP tools included",
+    "mode": "full"
+  },
+  {
+    "from": "List, add, remove, or rename encrypted named secrets",
+    "to": "列出、添加、移除或重命名加密的命名密钥/List, add, remove, or rename encrypted named secrets",
+    "mode": "full"
+  },
+  {
+    "from": "Transfer, import, or check ownership of saved sessions",
+    "to": "转移、导入或检查已保存会话的所有权/Transfer, import, or check ownership of saved sessions",
+    "mode": "full"
+  },
+  {
+    "from": "Run a POSIX sh on the built-in shell engine (all arguments go to sh)",
+    "to": "在内置 shell 引擎上运行 POSIX sh（所有参数传给 sh）/Run a POSIX sh on the built-in shell engine (all arguments go to sh)",
+    "mode": "full"
+  },
+  {
+    "from": "Estimate model parameter count and memory profile using incompressible Wikidata facts and public-domain text memorization",
+    "to": "借助不可压缩的 Wikidata 事实与公有领域文本记忆估算模型参数量与内存特征/Estimate model parameter count and memory profile using incompressible Wikidata facts and public-domain text memorization",
+    "mode": "full"
+  },
+  {
+    "from": "Print the first 1 MiB of a file (or stdin) heat-tinted, ranking its nonblank lines together with Stencil Spotlight",
+    "to": "按热度着色打印文件（或标准输入）前 1 MiB，并结合 Stencil Spotlight 对非空行排序/Print the first 1 MiB of a file (or stdin) heat-tinted, ranking its nonblank lines together with Stencil Spotlight",
+    "mode": "full"
+  },
+  {
+    "from": "View usage statistics and composer prediction acceptance",
+    "to": "查看用量统计与输入框预测采纳率/View usage statistics and composer prediction acceptance",
+    "mode": "full"
+  },
+  {
+    "from": "Estimate reliable working-memory span: filter and numerically sort progressively larger shuffled lists of Korean and Chinese names",
+    "to": "估算可靠工作记忆跨度：对逐步增大的乱序中韩姓名列表执行筛选与数字排序/Estimate reliable working-memory span: filter and numerically sort progressively larger shuffled lists of Korean and Chinese names",
+    "mode": "full"
+  },
+  {
+    "from": "List or clear managed Git and ovnfs worktrees, or add a linked Git worktree at a path",
+    "to": "列出或清理受管的 Git 与 ovnfs 工作树，或在指定路径添加关联的 Git 工作树/List or clear managed Git and ovnfs worktrees, or add a linked Git worktree at a path",
+    "mode": "full"
+  },
+  {
+    "from": "Run zsh 5.9 on the built-in shell engine (all arguments go to zsh)",
+    "to": "在内置 shell 引擎上运行 zsh 5.9（所有参数传给 zsh）/Run zsh 5.9 on the built-in shell engine (all arguments go to zsh)",
+    "mode": "full"
+  },
+  {
+    "from": "Run Python/JS cells with browser, computer, and binary-analysis helpers",
+    "to": "运行 Python/JS 单元，内置浏览器、桌面控制与二进制分析辅助功能/Run Python/JS cells with browser, computer, and binary-analysis helpers",
+    "mode": "full"
+  },
+  {
+    "from": "Query and act on GitLab projects, issues, MRs, and CI pipelines",
+    "to": "查询并操作 GitLab 项目、议题、合并请求与 CI 流水线/Query and act on GitLab projects, issues, MRs, and CI pipelines",
+    "mode": "full"
+  },
+  {
+    "from": "Mark a conversation checkpoint before exploratory work",
+    "to": "在探索性工作前标记对话检查点/Mark a conversation checkpoint before exploratory work",
+    "mode": "full"
+  },
+  {
+    "from": "Continue in your browser. If it didn't open, open or copy the link below.",
+    "to": "请在浏览器中继续。如未自动打开，请打开或复制下方链接。/Continue in your browser. If it didn't open, open or copy the link below.",
+    "mode": "full"
+  },
+  {
+    "from": "Copy code",
+    "to": "复制验证码/Copy code",
+    "mode": "full"
+  },
+  {
+    "from": "Couldn't complete sign-in with that. Paste the address from your browser or the code it shows.",
+    "to": "无法使用该内容完成登录。请粘贴浏览器地址栏链接或页面显示的验证码。/Couldn't complete sign-in with that. Paste the address from your browser or the code it shows.",
+    "mode": "full"
+  },
+  {
+    "from": "Enter this code on the sign-in page to connect your account.",
+    "to": "在登录页面输入此验证码以连接你的账号。/Enter this code on the sign-in page to connect your account.",
+    "mode": "full"
+  },
+  {
+    "from": "Open sign-in page",
+    "to": "打开登录页面/Open sign-in page",
+    "mode": "full"
+  },
+  {
+    "from": "Choose how to connect",
+    "to": "选择连接方式/Choose how to connect",
+    "mode": "full"
+  },
+  {
+    "from": "No sign-in methods available",
+    "to": "没有可用的登录方式/No sign-in methods available",
+    "mode": "full"
+  },
+  {
+    "from": "Not configured",
+    "to": "未配置/Not configured",
+    "mode": "full"
+  },
+  {
+    "from": "Search providers\\u2026",
+    "to": "搜索提供商\\u2026/Search providers\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Sign in",
+    "to": "登录/Sign in",
+    "mode": "full"
+  },
+  {
+    "from": "Sign out",
+    "to": "退出登录/Sign out",
+    "mode": "full"
+  },
+  {
+    "from": "Sign out here or disconnect on all devices",
+    "to": "在此设备退出登录或在所有设备断开连接/Sign out here or disconnect on all devices",
+    "mode": "full"
+  },
+  {
+    "from": "Sign out on this device",
+    "to": "在此设备退出登录/Sign out on this device",
+    "mode": "full"
+  },
+  {
+    "from": "OAuth callback received; completing login\\u2026",
+    "to": "已收到 OAuth 回调，正在完成登录\\u2026/OAuth callback received; completing login\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Pin a stored OAuth account to the current provider for this session",
+    "to": "将已保存的 OAuth 账号固定到本会话的当前提供商/Pin a stored OAuth account to the current provider for this session",
+    "mode": "full"
+  },
+  {
+    "from": "Pin the account this session sends its requests with",
+    "to": "固定本会话发送请求时使用的账号/Pin the account this session sends its requests with",
+    "mode": "full"
+  },
+  {
+    "from": "Unpin the current provider's account so it is selected automatically again",
+    "to": "取消固定当前提供商账号，恢复自动选择/Unpin the current provider's account so it is selected automatically again",
+    "mode": "full"
+  },
+  {
+    "from": "Each quota shows the mean across a provider's accounts; it resets with the fullest one",
+    "to": "各项配额显示该提供商下所有账号的均值，并随余量最充足的账号一同重置/Each quota shows the mean across a provider's accounts; it resets with the fullest one",
+    "mode": "full"
+  },
+  {
+    "from": "Every quota untouched",
+    "to": "所有配额均未使用/Every quota untouched",
+    "mode": "full"
+  },
+  {
+    "from": "History unavailable",
+    "to": "历史记录不可用/History unavailable",
+    "mode": "full"
+  },
+  {
+    "from": "Last 30 days",
+    "to": "最近 30 天/Last 30 days",
+    "mode": "full"
+  },
+  {
+    "from": "No activity yet",
+    "to": "暂无活动/No activity yet",
+    "mode": "full"
+  },
+  {
+    "from": "No quotas reported",
+    "to": "未报告任何配额/No quotas reported",
+    "mode": "full"
+  },
+  {
+    "from": "No usage data",
+    "to": "暂无用量数据/No usage data",
+    "mode": "full"
+  },
+  {
+    "from": "No usage yet",
+    "to": "暂无用量/No usage yet",
+    "mode": "full"
+  },
+  {
+    "from": "Nothing used on any quota yet.",
+    "to": "所有配额均尚未消耗。/Nothing used on any quota yet.",
+    "mode": "full"
+  },
+  {
+    "from": "Past year",
+    "to": "过去一年/Past year",
+    "mode": "full"
+  },
+  {
+    "from": "Quotas show here once a signed-in provider reports usage, and the calendar fills in as you work.",
+    "to": "已登录的提供商上报用量后配额会显示在此，日历也会随你的工作逐步填充。/Quotas show here once a signed-in provider reports usage, and the calendar fills in as you work.",
+    "mode": "full"
+  },
+  {
+    "from": "Reported this session",
+    "to": "本次会话已上报/Reported this session",
+    "mode": "full"
+  },
+  {
+    "from": "Server-reported session AI-credit charge",
+    "to": "服务端上报的本次会话 AI 积分消耗/Server-reported session AI-credit charge",
+    "mode": "full"
+  },
+  {
+    "from": "Session AI Credits",
+    "to": "会话 AI 积分/Session AI Credits",
+    "mode": "full"
+  },
+  {
+    "from": "These providers report no quota windows to track",
+    "to": "这些提供商未上报可追踪的配额窗口/These providers report no quota windows to track",
+    "mode": "full"
+  },
+  {
+    "from": "Tightest quota",
+    "to": "最紧张的配额/Tightest quota",
+    "mode": "full"
+  },
+  {
+    "from": "Under pressure",
+    "to": "配额偏紧/Under pressure",
+    "mode": "full"
+  },
+  {
+    "from": "Busiest day",
+    "to": "最忙的一天/Busiest day",
+    "mode": "full"
+  },
+  {
+    "from": "Rate-limit resets",
+    "to": "速率限制重置/Rate-limit resets",
+    "mode": "full"
+  },
+  {
+    "from": "Spend a saved reset to refresh an account's rate limit now",
+    "to": "消耗一次已保存的重置额度以立即刷新账号的速率限制/Spend a saved reset to refresh an account's rate limit now",
+    "mode": "full"
+  },
+  {
+    "from": "Spend reset",
+    "to": "使用重置额度/Spend reset",
+    "mode": "full"
+  },
+  {
+    "from": "omp settings",
+    "to": "omp 设置/omp settings",
+    "mode": "full"
+  },
+  {
+    "from": "Search settings",
+    "to": "搜索设置/Search settings",
+    "mode": "full"
+  },
+  {
+    "from": "Loading installed plugins\\u2026",
+    "to": "正在加载已安装的插件\\u2026/Loading installed plugins\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Enable or disable this marketplace plugin; running sessions keep it until restart",
+    "to": "启用或禁用此市场插件；运行中的会话在重启前保持当前状态/Enable or disable this marketplace plugin; running sessions keep it until restart",
+    "mode": "full"
+  },
+  {
+    "from": "Enable or disable this plugin; running sessions keep it until restart",
+    "to": "启用或禁用此插件；运行中的会话在重启前保持当前状态/Enable or disable this plugin; running sessions keep it until restart",
+    "mode": "full"
+  },
+  {
+    "from": "No matching plugins",
+    "to": "没有匹配的插件/No matching plugins",
+    "mode": "full"
+  },
+  {
+    "from": "No matching models",
+    "to": "没有匹配的模型/No matching models",
+    "mode": "full"
+  },
+  {
+    "from": "Copy model id",
+    "to": "复制模型 ID/Copy model id",
+    "mode": "full"
+  },
+  {
+    "from": "Compacts at",
+    "to": "压缩阈值/Compacts at",
+    "mode": "full"
+  },
+  {
+    "from": "Max output",
+    "to": "最大输出/Max output",
+    "mode": "full"
+  },
+  {
+    "from": "Assign role",
+    "to": "分配角色/Assign role",
+    "mode": "full"
+  },
+  {
+    "from": "Chat roles",
+    "to": "对话角色/Chat roles",
+    "mode": "full"
+  },
+  {
+    "from": "Clear chain",
+    "to": "清空回退链/Clear chain",
+    "mode": "full"
+  },
+  {
+    "from": "Compaction limit",
+    "to": "压缩上限/Compaction limit",
+    "mode": "full"
+  },
+  {
+    "from": "Create role",
+    "to": "创建角色/Create role",
+    "mode": "full"
+  },
+  {
+    "from": "Fallback chain",
+    "to": "回退链/Fallback chain",
+    "mode": "full"
+  },
+  {
+    "from": "Log in",
+    "to": "登录/Log in",
+    "mode": "full"
+  },
+  {
+    "from": "Manage access",
+    "to": "管理访问权限/Manage access",
+    "mode": "full"
+  },
+  {
+    "from": "New fallback chain\\u2026",
+    "to": "新建回退链\\u2026/New fallback chain\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "New role",
+    "to": "新建角色/New role",
+    "mode": "full"
+  },
+  {
+    "from": "New role\\u2026",
+    "to": "新建角色\\u2026/New role\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Next preset",
+    "to": "下一个预设/Next preset",
+    "mode": "full"
+  },
+  {
+    "from": "Not signed in",
+    "to": "未登录/Not signed in",
+    "mode": "full"
+  },
+  {
+    "from": "Pick fallback",
+    "to": "选择回退模型/Pick fallback",
+    "mode": "full"
+  },
+  {
+    "from": "Pick model",
+    "to": "选择模型/Pick model",
+    "mode": "full"
+  },
+  {
+    "from": "Refresh provider",
+    "to": "刷新提供商/Refresh provider",
+    "mode": "full"
+  },
+  {
+    "from": "Save preset",
+    "to": "保存预设/Save preset",
+    "mode": "full"
+  },
+  {
+    "from": "Set compaction point",
+    "to": "设置压缩触发点/Set compaction point",
+    "mode": "full"
+  },
+  {
+    "from": "Set icon",
+    "to": "设置图标/Set icon",
+    "mode": "full"
+  },
+  {
+    "from": "Quick role switch \\u2014 applies its model and thinking for this session",
+    "to": "快速切换角色 \\u2014 为本会话应用对应模型与思考层级/Quick role switch \\u2014 applies its model and thinking for this session",
+    "mode": "full"
+  },
+  {
+    "from": "Search Task models\\u2026",
+    "to": "搜索任务模型\\u2026/Search Task models\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Search, @ for roles\\u2026",
+    "to": "搜索，输入 @ 选择角色\\u2026/Search, @ for roles\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Session-only switch \\u2014 role models stay unchanged",
+    "to": "仅本会话切换 \\u2014 不更改模型角色配置/Session-only switch \\u2014 role models stay unchanged",
+    "mode": "full"
+  },
+  {
+    "from": "Task subagent switch \\u2014 spawned task agents use this model (session-only)",
+    "to": "任务子代理切换 \\u2014 派发的任务代理将使用此模型（仅本会话）/Task subagent switch \\u2014 spawned task agents use this model (session-only)",
+    "mode": "full"
+  },
+  {
+    "from": "Save and switch model presets (role models + thinking level)",
+    "to": "保存并切换模型预设（模型角色 + 思考层级）/Save and switch model presets (role models + thinking level)",
+    "mode": "full"
+  },
+  {
+    "from": "Set or show reasoning effort (thinking level, intelligence)",
+    "to": "设置或查看推理强度（思考层级）/Set or show reasoning effort (thinking level, intelligence)",
+    "mode": "full"
+  },
+  {
+    "from": "Show or set sampling overrides for this session (provider support varies)",
+    "to": "查看或设置本会话的采样参数覆盖（支持情况因提供商而异）/Show or set sampling overrides for this session (provider support varies)",
+    "mode": "full"
+  },
+  {
+    "from": "Toggle fast service (priority tier)",
+    "to": "切换快速服务（优先层级）/Toggle fast service (priority tier)",
+    "mode": "full"
+  },
+  {
+    "from": "Toggle Ultrafast service on supported OpenAI-family models",
+    "to": "在支持的 OpenAI 系列模型上切换极速服务/Toggle Ultrafast service on supported OpenAI-family models",
+    "mode": "full"
+  },
+  {
+    "from": "Toggle computer use for this session",
+    "to": "切换本会话的桌面控制功能/Toggle computer use for this session",
+    "mode": "full"
+  },
+  {
+    "from": "Toggle advisor",
+    "to": "切换顾问模式/Toggle advisor",
+    "mode": "full"
+  },
+  {
+    "from": "Manage model presets",
+    "to": "管理模型预设/Manage model presets",
+    "mode": "full"
+  },
+  {
+    "from": "Manage saved and session secrets (list, add, rm)",
+    "to": "管理已保存和仅限本会话的密钥（list、add、rm）/Manage saved and session secrets (list, add, rm)",
+    "mode": "full"
+  },
+  {
+    "from": "Send a prompt later: after a duration, at a time, or when the rate limit resets",
+    "to": "定时发送提示词：延迟一段时间、在指定时刻或速率限制重置后发送/Send a prompt later: after a duration, at a time, or when the rate limit resets",
+    "mode": "full"
+  },
+  {
+    "from": "Compact in the background with a handoff summary (alias for /compact handoff)",
+    "to": "在后台生成交接摘要并就地压缩（/compact handoff 的别名）/Compact in the background with a handoff summary (alias for /compact handoff)",
+    "mode": "full"
+  },
+  {
+    "from": "Fork this session, or open it in a multiplexer pane or window",
+    "to": "分叉当前会话，或在终端复用器窗格/窗口中打开/Fork this session, or open it in a multiplexer pane or window",
+    "mode": "full"
+  },
+  {
+    "from": "Cancel a running background job",
+    "to": "取消正在运行的后台作业/Cancel a running background job",
+    "mode": "full"
+  },
+  {
+    "from": "Cancel a scheduled prompt",
+    "to": "取消定时提示词/Cancel a scheduled prompt",
+    "mode": "full"
+  },
+  {
+    "from": "Background jobs",
+    "to": "后台作业/Background jobs",
+    "mode": "full"
+  },
+  {
+    "from": "Commands and subagent tasks started in the background show up here while they run.",
+    "to": "后台启动的命令与子代理任务运行期间会显示在此。/Commands and subagent tasks started in the background show up here while they run.",
+    "mode": "full"
+  },
+  {
+    "from": "Paused \\u2014 ready to suspend",
+    "to": "已暂停 \\u2014 可安全挂起/Paused \\u2014 ready to suspend",
+    "mode": "full"
+  },
+  {
+    "from": "Pausing \\u2014 waiting for work to settle",
+    "to": "正在暂停 \\u2014 等待进行中的任务收尾/Pausing \\u2014 waiting for work to settle",
+    "mode": "full"
+  },
+  {
+    "from": "Main agent, subagents and advisor stop at their next step.",
+    "to": "主代理、子代理与顾问将在下一步暂停。/Main agent, subagents and advisor stop at their next step.",
+    "mode": "full"
+  },
+  {
+    "from": "Edit files freely, then tell the agent what changed.",
+    "to": "你可以自由编辑文件，恢复后告知代理做了哪些改动即可。/Edit files freely, then tell the agent what changed.",
+    "mode": "full"
+  },
+  {
+    "from": "A reply or tool already under way completes; nothing new starts.",
+    "to": "已在进行中的回复或工具调用会自然完成，不会启动新操作。/A reply or tool already under way completes; nothing new starts.",
+    "mode": "full"
+  },
+  {
+    "from": "Steering and follow-ups already queued send after you resume.",
+    "to": "已排队的引导消息与后续指令将在恢复后发送。/Steering and follow-ups already queued send after you resume.",
+    "mode": "full"
+  },
+  {
+    "from": "Resume Session",
+    "to": "恢复会话/Resume Session",
+    "mode": "full"
+  },
+  {
+    "from": "No matching sessions",
+    "to": "没有匹配的会话/No matching sessions",
+    "mode": "full"
+  },
+  {
+    "from": "Search sessions\\u2026",
+    "to": "搜索会话\\u2026/Search sessions\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Search all sessions\\u2026",
+    "to": "搜索全部会话\\u2026/Search all sessions\\u2026",
+    "mode": "full"
+  },
+  {
+    "from": "Show graph",
+    "to": "显示分支图/Show graph",
+    "mode": "full"
+  },
+  {
+    "from": "Hide graph",
+    "to": "隐藏分支图/Hide graph",
+    "mode": "full"
+  },
+  {
+    "from": "Show forks",
+    "to": "显示分叉/Show forks",
+    "mode": "full"
+  },
+  {
+    "from": "Fold forks",
+    "to": "折叠分叉/Fold forks",
+    "mode": "full"
+  },
+  {
+    "from": "Rewind to here",
+    "to": "回退到此处/Rewind to here",
+    "mode": "full"
+  },
+  {
+    "from": "Continue from here",
+    "to": "从此处继续/Continue from here",
+    "mode": "full"
+  },
+  {
+    "from": "Answer this question",
+    "to": "回答此问题/Answer this question",
+    "mode": "full"
+  },
+  {
+    "from": "Cancel without answering",
+    "to": "取消且不回答/Cancel without answering",
+    "mode": "full"
+  },
+  {
+    "from": "Custom answer",
+    "to": "自定义回答/Custom answer",
+    "mode": "full"
+  },
+  {
+    "from": "Other (type your own)",
+    "to": "其他（自行输入）/Other (type your own)",
+    "mode": "full"
+  },
+  {
+    "from": "Submit the answers",
+    "to": "提交回答/Submit the answers",
+    "mode": "full"
+  },
+  {
+    "from": "Plan review",
+    "to": "计划审阅/Plan review",
+    "mode": "full"
+  },
+  {
+    "from": "Save plan",
+    "to": "保存计划/Save plan",
+    "mode": "full"
+  },
+  {
+    "from": "Approve options",
+    "to": "批准选项/Approve options",
+    "mode": "full"
+  },
+  {
+    "from": "Model that executes the plan",
+    "to": "执行该计划的模型/Model that executes the plan",
+    "mode": "full"
+  },
+  {
+    "from": "Session info",
+    "to": "会话信息/Session info",
+    "mode": "full"
+  },
+  {
+    "from": "Context window",
+    "to": "上下文窗口/Context window",
+    "mode": "full"
+  },
+  {
+    "from": "Context usage by category",
+    "to": "按类别统计的上下文用量/Context usage by category",
+    "mode": "full"
+  },
+  {
+    "from": "No side questions yet",
+    "to": "暂无侧边问答/No side questions yet",
+    "mode": "full"
+  },
+  {
+    "from": "Branch to chat",
+    "to": "分叉到主对话/Branch to chat",
+    "mode": "full"
+  },
+  {
+    "from": "Search, install, and update registry skills; review learned skills",
+    "to": "搜索、安装和更新注册表技能；查看已学习的技能/Search, install, and update registry skills; review learned skills",
+    "mode": "full"
+  }
+]

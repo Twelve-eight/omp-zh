@@ -10,7 +10,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { scanStrings } = require('../lib/translate.js');
+const { compileDictionary, translate } = require('../lib/translate.js');
 const { loadDict } = require('../lib/dict.js');
 const { loadModules, moduleName, moduleSource } = require('../lib/bundle.js');
 
@@ -25,42 +25,36 @@ const OUT = opt('out') || path.join(root, 'work', `gaps-${version}.txt`);
 if (!fs.existsSync(SRC)) { console.error(`official executable not found: ${SRC}`); process.exit(2); }
 
 const dict = loadDict();
-const fulls = new Set(dict.filter((e) => e.mode === 'full').map((e) => e.from));
-const subs = dict.filter((e) => e.mode === 'sub');
-const stripInterp = (s) => s.replace(/\$\{[^}]*\}/g, '');
-const hits = (lit) => {
-  if (fulls.has(lit.content)) return true;
-  const text = lit.isTemplate ? stripInterp(lit.content) : lit.content;
-  return subs.some((e) => text.includes(e.from));
-};
+const compiled = compileDictionary(dict);
+const patch = path.join(root, 'patches', `${version}.js`);
+const displayOnly = fs.existsSync(patch) && require(patch).displayOnly;
 const isNonUi = (s) => s.length < 6 || s.length > 200 || !/\s/.test(s) || /[\r\n]/.test(s) || s.includes('${') ||
   /^[A-Za-z_$][\w$]*$/.test(s) || /^[+-]?\d[\d,_]*(?:\.\d+)?%?$/.test(s) || /^[a-z][a-z0-9+.-]*:\/\/\S*$/i.test(s) || /^[A-Za-z]:[\\/]/.test(s);
 
 const { mods } = loadModules(fs.readFileSync(SRC));
-const gaps = new Map(); // literal -> first module name
+const gaps = new Map();
 const used = new Set();
-let total = 0, vendorSkips = 0;
-// Vendored third-party bundles carry thousands of English messages that must never be
-// translated (axe-core ships its strings as UTF-16 text). Their literals still count for
-// dictionary usage, so dead-entry detection stays accurate, but they are not gaps.
-const VENDOR = /(?:^|\/)axe\.min/;
+let total = 0;
+const onHit = e => { total++; used.add(e); };
 for (const m of mods) {
   const name = moduleName(m);
   if (!name.endsWith('.js')) continue;
-  for (const lit of scanStrings(moduleSource(m))) {
+  const src = moduleSource(m);
+  translate(src, compiled, { displayOnly, onHit, onMiss(lit) {
     total++;
-    if (fulls.has(lit.content)) used.add(lit.content + '|full');
-    for (const e of subs) if (lit.content.includes(e.from)) used.add(e.from + '|sub');
-    if (VENDOR.test(name)) { vendorSkips++; continue; }
-    if (!lit.codeKey && !hits(lit) && !isNonUi(lit.content) && !gaps.has(lit.content)) gaps.set(lit.content, name);
-  }
+    const text = lit.content;
+    const isLabel = /^[A-Z][A-Za-z-]+$/.test(text) && /\b(?:label|title|head|placeholder|text):\s*$/.test(src.slice(Math.max(0, lit.start - 32), lit.start));
+    if (!isLabel && isNonUi(text)) return;
+    const source = lit.source || name;
+    gaps.set(source + '\0' + text, [text, source]);
+  } });
 }
-const dead = dict.filter((e) => !used.has(e.from + '|' + e.mode));
+const dead = dict.filter(e => !used.has(e));
 
-const lines = [`# omp ${version}: ${total} literals scanned (${vendorSkips} in vendored bundles skipped), ${gaps.size} untranslated sentence-like, ${dead.length} dead entries`, '', '## Untranslated'];
-for (const [s, mod] of [...gaps].sort((a, b) => a[1].localeCompare(b[1]) || a[0].localeCompare(b[0]))) lines.push(`${mod.replace(/^.*\/~BUN\/root\//, '')}\t${JSON.stringify(s)}`);
+const lines = [`# omp ${version}: ${total} candidates, ${gaps.size} untranslated by source, ${dead.length} dead entries`, '', '## Untranslated'];
+for (const [s, mod] of [...gaps.values()].sort((a, b) => a[1].localeCompare(b[1]) || a[0].localeCompare(b[0]))) lines.push(`${mod}\t${JSON.stringify(s)}`);
 lines.push('', '## Dead entries');
 for (const e of dead) lines.push(`[${e.mode}] ${JSON.stringify(e.from)}`);
 fs.mkdirSync(path.dirname(OUT), { recursive: true });
 fs.writeFileSync(OUT, lines.join('\n') + '\n');
-console.log(`${total} literals, ${gaps.size} untranslated sentence-like, ${dead.length} dead entries -> ${path.relative(process.cwd(), OUT)}`);
+console.log(`${total} candidates, ${gaps.size} untranslated by source, ${dead.length} dead entries -> ${path.relative(process.cwd(), OUT)}`);

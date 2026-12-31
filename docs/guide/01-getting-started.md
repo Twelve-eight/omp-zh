@@ -241,9 +241,7 @@ omp --model opus
 | `--canary` | 切换到 canary 通道并更新 |
 | `--stable` | 切回 stable 通道并更新 |
 
-对独立 exe 安装，`omp update` 从官方构建服务下载对应平台的构建，替换 `PATH` 上那个可执行文件本身。
-
-**因此在 omp-zh 的 exe 上，一旦 `omp update` 真的安装了更新，就会把它换成官方英文构建，汉化不会保留。** 已经是最新版本时它只打印 `Already up to date`，不改动文件；`--force` 会强制重装。omp-zh 的更新走 Releases：
+上表描述的是官方版。旧汉化版若执行整包更新，会换成官方英文版。**从 19.9.1 起，omp-zh 拒绝用英文版替换自身**，包括 `--force`。仍可用 `--check` 查上游版本、用 `--plugins` 更新插件。汉化版更新走本项目 Releases：
 
 ```powershell
 # 1. 从 Releases 下载新的 omp-zh-<版本号>.exe 与 SHA256SUMS.txt

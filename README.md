@@ -23,7 +23,7 @@ omp 是一个在终端里运行的编程代理（coding agent）。omp-zh 用官
 
 omp-zh 与官方版共用 `%USERPROFILE%\.omp`，配置、会话和技能可以直接沿用，两者随时可以互换。目前只发布 Windows x64 版本。
 
-不要用 `omp update` 更新汉化版：它会下载官方英文版并覆盖当前文件。新版本请从 Releases 下载。
+汉化更新请从本项目 Releases 下载。19.9.1 起，汉化版只提示上游新版本，不自动安装英文版；`omp update --check` 可查询上游，`omp update --plugins` 可更新插件。旧版直接运行 `omp update` 会覆盖汉化版。
 
 ## 文档
 
@@ -35,10 +35,10 @@ omp-zh 与官方版共用 `%USERPROFILE%\.omp`，配置、会话和技能可以�
 
 | 方面 | 内容 |
 |---|---|
-| 界面文字 | CLI 帮助、TUI、设置界面、斜杠命令说明、登录向导等约 3700 条文字双语显示。 |
+| 界面文字 | CLI 帮助、TUI、设置、斜杠命令说明和登录向导等采用中英对照。19.9.1 起按源码位置区分同词异义，如布局的“紧凑”和循环操作的“压缩上下文”。 |
 | 保持英文 | 发给模型的文字（系统提示、工具说明、工具结果）、代码里用来比较的字符串、HTTP 头和对象键。翻译它们会改变程序行为。 |
 | 行为补丁 | 子进程不再弹出或借用控制台窗口；自动续跑与重试不在固定次数后放弃；部分网关的加密推理错误按可重试处理；Claude 历史思考不再让自动压缩提前触发；OpenAI 兼容端点不再强制 `tool_choice`（DeepSeek 推理模型经第三方网关时会因此返回 400）。详见 [docs/patches.md](docs/patches.md)。 |
-| 未改动 | 模型调用、权限与审批、会话格式、配置格式、网络请求。 |
+| 保持兼容 | 权限与审批决策、会话格式、配置格式。汉化版忽略官方整包自动安装选项，不修改共享配置。 |
 
 ## 从源码构建
 
@@ -47,12 +47,12 @@ omp-zh 与官方版共用 `%USERPROFILE%\.omp`，配置、会话和技能可以�
 ```powershell
 git clone https://github.com/Twelve-eight/omp-zh.git
 cd omp-zh
-node scripts/fetch-upstream.js 18.14.0   # 下载官方 exe 并校验官方摘要
-node build.js 18.14.0                    # 输出 work/omp-zh-18140.exe
-node verify.js 18.14.0                   # 运行该版本的全部检查
+node scripts/fetch-upstream.js 19.9.1   # 下载官方 exe 并校验官方摘要
+node build.js 19.9.1                    # 输出 work/omp-zh-1991.exe
+node verify.js 19.9.1                   # 运行该版本的全部检查
 ```
 
-同一份源码与同一个官方 exe 构建出的文件逐字节相同，可以和 Releases 中的哈希直接比对。
+本地化改变了文件内容，产物不带上游数字签名。请校验对应版本的 SHA-256，不要把官方原版的摘要当作汉化版摘要。安装到现有路径时，`scripts/install-local.js` 会在替换前保留 `.bak-<任务号>` 备份；文件被占用时暂存为 `.new`，不强退现有会话。
 
 适配上游新版本的步骤见 [docs/updating.md](docs/updating.md)，代码结构见 [docs/architecture.md](docs/architecture.md)。
 
