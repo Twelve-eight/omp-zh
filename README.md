@@ -16,7 +16,7 @@
 
 **用中文读懂终端，按英文原名查文档。** omp-zh 是 [Oh My Pi](https://github.com/can1357/oh-my-pi) 的非官方 Windows x64 汉化版。设置、会话、模型选择和审批提示采用中英对照；快捷键提示优先用简短中文。命令、配置键和模型 ID 保留原名。
 
-> **选版本：** `exe` 是已发布的可执行文件，`source` 是主分支适配的上游版本。两者可能不同。需要 **19.9.1** 时，请先看 [Releases](https://github.com/Twelve-eight/omp-zh/releases) 的版本号；没有对应附件时，可按下方步骤从源码构建。
+> **选版本：** `exe` 是已发布的可执行文件，`source` 是主分支适配的上游版本。下载 [19.9.1 汉化版及校验文件](https://github.com/Twelve-eight/omp-zh/releases/tag/v19.9.1-zh)，或按下方步骤从源码构建。
 
 ## 安装：和官方版并排使用
 
